@@ -68,7 +68,7 @@ code{font:12.5px var(--mono);background:var(--card2);border:1px solid var(--line
 /* hero */
 .hero{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(28px,4.6vw,58px);position:relative;overflow:hidden;box-shadow:var(--shadow);animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .hero:after{content:"";position:absolute;width:290px;height:290px;border:1px solid var(--line);border-radius:50%;right:-150px;top:-150px;pointer-events:none}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes rise{from{transform:translateY(16px)}to{transform:none}}
 .hero .mascot{height:96px;width:auto;margin-bottom:22px}
 .eyebrow,.kicker{font:800 11px var(--label);text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
 .hero h1{font:800 clamp(46px,7.2vw,92px)/.86 var(--display);letter-spacing:-.02em;text-transform:uppercase;max-width:900px;margin:22px 0 24px;position:relative;z-index:1}
@@ -176,7 +176,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
   .d-flow i{width:8px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style>
+.byline{margin:14px 0 18px;font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.byline a{color:inherit;text-decoration:underline;text-underline-offset:3px}.flinks{display:flex;gap:18px;flex-wrap:wrap}</style>
 
 <link rel="canonical" href="https://work.falsewinger.com/case-study/zociowl-report">
 <meta property="og:type" content="article">
@@ -184,7 +184,46 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
 <meta property="og:description" content="A private dashboard bringing Instagram, Google Analytics and AdSense figures into one page.">
 <meta property="og:url" content="https://work.falsewinger.com/case-study/zociowl-report">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin></head>
+<link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Every account and site, on one page.",
+  "description": "Zociowl Report is a private dashboard that brings Instagram, Google Analytics and AdSense figures into one page.",
+  "url": "https://work.falsewinger.com/case-study/zociowl-report",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://work.falsewinger.com/case-study/zociowl-report"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://work.falsewinger.com/#person",
+    "name": "Sripad Kilikar",
+    "url": "https://work.falsewinger.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://work.falsewinger.com/#publisher",
+    "name": "Sripad Kilikar",
+    "url": "https://work.falsewinger.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://work.falsewinger.com/profile.jpg",
+      "width": 400,
+      "height": 400
+    }
+  },
+  "datePublished": "2026-11-13",
+  "dateModified": "2026-11-19",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "@id": "https://work.falsewinger.com/#website"
+  }
+}
+</script>
+</head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
 <header class="bar">
@@ -203,6 +242,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
     
     <div class="eyebrow">A private analytics dashboard</div>
     <h1>Every account and site, <span>on one page.</span></h1>
+    <p class="byline">By <a href="../index.html#about">Sripad Kilikar</a> · Published <time datetime="2026-11-13">13 Nov 2026</time> · Updated <time datetime="2026-11-19">19 Nov 2026</time></p>
     <p class="lede">Checking several Instagram accounts, Google Analytics and AdSense one by one was eating my mornings. Zociowl Report brings them together in one dashboard, built with AI instead of a developer.</p>
     <div class="tags"><span>React</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Recharts</span><span>Cloudflare Access</span></div>
     <div class="actions"><a class="btn ghost" href="../index.html">Back to portfolio</a></div>
@@ -261,7 +301,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
 <footer>
   <div class="wrap">
     <span>Zociowl Report · a personal project by Sripad</span>
-    <a href="../index.html">work.falsewinger.com</a>
+    <span class="flinks"><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a href="../index.html">work.falsewinger.com</a></span>
   </div>
 </footer>
 <script>
