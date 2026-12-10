@@ -7,8 +7,8 @@
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zociowl Report · an analytics dashboard by Sripad</title>
-<meta name="description" content="Zociowl Report is a private dashboard that brings Instagram, Google Analytics and AdSense figures into one page.">
+<title>Zociowl Report · agency analytics and workflow dashboard by Sripad</title>
+<meta name="description" content="A private agency dashboard combining social and website analytics with work management and a client portal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
@@ -228,7 +228,7 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
 <a class="skip" href="#top">Skip to content</a>
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#top">Zociowl Report</a>
+    <a class="brand" href="#top">Zociowl / Agency Dashboard</a>
     <nav aria-label="Sections">
       <a class="sec" href="#features">Features</a><a class="sec" href="#build">How it’s built</a>
       <a href="../index.html">Portfolio</a>
@@ -240,13 +240,13 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
 <main class="wrap" id="top">
   <div class="hero">
     
-    <div class="eyebrow">A private analytics dashboard</div>
-    <h1>Every account and site, <span>on one page.</span></h1>
+    <div class="eyebrow">Private agency analytics &amp; work hub</div>
+    <h1>Performance and operations, <span>in one workspace.</span></h1>
     <p class="byline">By <a href="../index.html#about">Sripad Kilikar</a> · Published <time datetime="2026-11-13">13 Nov 2026</time> · Updated <time datetime="2026-11-19">19 Nov 2026</time></p>
-    <p class="lede">Checking several Instagram accounts, Google Analytics and AdSense one by one was eating my mornings. Zociowl Report brings them together in one dashboard, built with AI instead of a developer.</p>
-    <div class="tags"><span>React</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Recharts</span><span>Cloudflare Access</span></div>
+    <p class="lede">Zociowl grew from a multi-account reporting dashboard into a private agency workspace. It brings social and website performance together with tasks, time tracking, notes, client messaging and a client portal, protected by Cloudflare Access.</p>
+    <div class="tags"><span>React</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Cloudflare D1</span><span>Cloudflare Access</span><span>GA4</span><span>AdSense</span><span>Instagram</span><span>Facebook</span><span>YouTube</span></div>
     <div class="actions"><a class="btn ghost" href="../index.html">Back to portfolio</a></div>
-    <div class="facts" style="--n:3"><div class="fact"><b>8am</b><span>Daily data refresh</span></div><div class="fact"><b>3</b><span>Sources: Instagram, GA, AdSense</span></div><div class="fact"><b>1</b><span>Page instead of many tabs</span></div></div>
+    <div class="facts" style="--n:3"><div class="fact"><b>8am</b><span>Daily data refresh</span></div><div class="fact"><b>5</b><span>Connected platform categories</span></div><div class="fact"><b>1</b><span>Workspace for reporting and operations</span></div></div>
     
   </div>
 
@@ -296,11 +296,22 @@ footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
     <div class="specs"><div class="spec"><b>React + TypeScript</b><span>The dashboard interface, built with Vite</span></div><div class="spec"><b>Recharts</b><span>Charts for traffic, growth and revenue</span></div><div class="spec"><b>Cloudflare Workers</b><span>Serves the app and its API</span></div><div class="spec"><b>Cloudflare D1</b><span>Stores daily figures for each account</span></div><div class="spec"><b>Cloudflare Access</b><span>Keeps the dashboard behind a single login</span></div><div class="spec"><b>Scheduled jobs</b><span>A daily run at 08:00 IST and a check every 15 minutes</span></div></div>
     <p class="closing">I designed it by sharing reference dashboards I liked and iterating on layouts with AI, then built and refined it step by step with AI writing the code. It is a private tool made for how I actually work, and the interface labels any figure that is sample data.</p>
   </section>
+  <section id="agency-workspace">
+    <div class="head"><span class="kicker">Agency workspace</span><h2>Beyond the metrics</h2><p>The dashboard expanded from reporting into the day-to-day work around client accounts.</p></div>
+    <div class="grid">
+      <article class="card"><h3>Multi-platform reporting</h3><p>Account-level reporting for Instagram, Facebook, YouTube, Google Analytics 4 and AdSense, with date ranges, account filters and scheduled refresh workflows.</p></article>
+      <article class="card"><h3>Work hub</h3><p>Tasks, time tracking and internal notes sit alongside performance reporting, reducing the need to move between separate tools.</p></article>
+      <article class="card"><h3>Client portal</h3><p>Client users are scoped to their own brands, accounts, tasks and conversations, while internal notes and time entries remain private to the agency team.</p></article>
+      <article class="card"><h3>Access and data boundaries</h3><p>Cloudflare Access protects sign-in; the Worker validates Access identity and checks membership before returning workspace data.</p></article>
+    </div>
+    <p class="closing">The project demonstrates how a reporting utility can evolve into an operating system for a small agency: analytics, client collaboration and internal delivery in one controlled workspace. Production and preview environments use separate data modes; sample data is clearly distinguished from connected account data.</p>
+  </section>
+
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Zociowl Report · a personal project by Sripad</span>
+    <span>Zociowl / Agency Dashboard · a private project by Sripad</span>
     <span class="flinks"><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a href="../index.html">work.falsewinger.com</a></span>
   </div>
 </footer>

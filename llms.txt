@@ -1,10 +1,20 @@
 # Sripad Kilikar
 
-> Portfolio of Sripad Kilikar (@falsewinger), a content and social media strategist working across sports media, technology and lifestyle, and a builder of AI-assisted tools and workflows.
+> Portfolio of Sripad Kilikar (@falsewinger), a launch, content and growth strategist with 13+ years across sports media, technology and lifestyle. He builds audience growth systems, leads campaigns and independently prototypes digital products and AI-assisted workflows.
 
 ## About
 
-Sripad Kilikar is a content and social media strategist with 13 years in sports media, technology and lifestyle. His work includes editorial strategy, sports journalism, social media management, audience development, SEO, team leadership and building practical digital tools.
+Sripad Kilikar connects editorial strategy, creative execution, social distribution, audience development and product thinking. His work spans sports journalism, campaign strategy, social media growth, SEO, newsroom operations, analytics dashboards and AI-assisted software prototypes.
+
+Selected career evidence:
+- 13+ years across content, social media, digital media and technology.
+- 25,000+ articles authored and edited.
+- 96M+ views generated through ZEE Unite8Sports social coverage for the 2026 FIFA World Cup, covering all 104 matches.
+- 5M+ social followers across accounts managed or grown (scope varies by campaign and account).
+- 3B+ social impressions across managed campaigns and accounts.
+- Led and trained teams, including a team of eight at ViralFooty and larger cross-functional editorial operations.
+
+## Contact and profiles
 
 - Website: https://work.falsewinger.com/
 - LinkedIn: https://www.linkedin.com/in/falsewinger
@@ -14,40 +24,57 @@ Sripad Kilikar is a content and social media strategist with 13 years in sports 
 - Contact: mailto:sripad@falsewinger.com
 - CV: https://work.falsewinger.com/Sripad_Kilikar_Resume_Dark.pdf
 
-## Services and capabilities
+## Capabilities
 
-- Content strategy, editorial planning and sports content production
-- Social media strategy, channel management and audience development
-- News writing, copy editing, SEO and editorial operations
-- AI-assisted app, dashboard and workflow prototyping
-- Content team management, contributor training and editorial standards
+- Launch strategy, campaign planning and creative execution
+- Content strategy, editorial planning and storytelling
+- Social distribution, audience development and organic growth
+- X, Facebook, Instagram and LinkedIn content strategy
+- Short-form and long-form video scripting and creative briefs
+- SEO, AEO, GEO and AI visibility auditing
+- Editorial operations, team leadership and contributor management
+- Analytics, performance reporting and campaign optimisation
+- AI-assisted product prototyping, workflow automation and product thinking
 
-## Selected projects
+## Selected campaign and growth case studies
 
-- [The Sportzine FPL](https://work.falsewinger.com/case-study/thesportzine-fpl.html): Fantasy Premier League tools and player analytics.
-- [Klixbait](https://work.falsewinger.com/case-study/klixbait.html): Privacy-first web analytics concept with live activity and interaction insights; the case-study preview uses sample data.
-- [Instym](https://work.falsewinger.com/case-study/instym.html): Instagram DM automation platform, documented at an early architecture and build stage.
-- [Reel Kitchen](https://work.falsewinger.com/case-study/reel-kitchen.html): A concept for turning short-form cooking videos into structured recipes and ingredient-led cooking suggestions.
-- [Rockos](https://work.falsewinger.com/case-study/notchos.html): A Mac notch-focused utility.
-- [Performance Report Builder](https://work.falsewinger.com/case-study/performance-report-builder.html): Browser-based performance report builder.
-- [Zociowl Report](https://work.falsewinger.com/case-study/zociowl-report.html): Social and website performance reporting dashboard.
-- [Sportskeeda](https://work.falsewinger.com/case-study/sportskeeda.html): Sports editorial and content work.
-- [The Sportzine](https://work.falsewinger.com/case-study/the-sportzine.html): Football publication and editorial project.
-- [FindYogi](https://work.falsewinger.com/case-study/find-yogi.html): Organic traffic up 3,000% in three months through blog content and articles on other sites.
-- [STYL](https://work.falsewinger.com/case-study/styl.html): Search content, CRM and app messaging for a salon-booking app.
-- [ViralFooty](https://work.falsewinger.com/case-study/viral-footy.html): Grew three Facebook and Twitter accounts past 750,000 followers in a year, then built a team of eight.
-- [FIFA World Cup 2026](https://work.falsewinger.com/case-study/world-cup-2026.html): Social coverage of all 104 matches for ZEE Unite8Sports with mktgstack.
+- [FIFA World Cup 2026 / ZEE Unite8Sports](https://work.falsewinger.com/case-study/world-cup-2026.html): Planned, ideated, wrote, briefed and published social coverage for all 104 matches; campaign generated 96M+ views.
+- [Sportskeeda](https://work.falsewinger.com/case-study/sportskeeda.html): Sports editorial, trend-led topic planning, contributor operations and social distribution.
+- [The Sportzine](https://work.falsewinger.com/case-study/the-sportzine.html): Founded and grew a football publication and its social presence.
+- [FindYogi](https://work.falsewinger.com/case-study/find-yogi.html): Organic website traffic increased 3,000% in three months through content and off-site publishing.
+- [ViralFooty](https://work.falsewinger.com/case-study/viral-footy.html): Grew three Facebook and Twitter accounts past 750,000 followers in a year and built a team of eight.
+- [STYL](https://work.falsewinger.com/case-study/styl.html): Search content, CRM, email and app messaging for a salon-booking app.
 
-## Portfolio sections
+## Products and systems
 
-The homepage includes profile and services, selected work, projects in development, skills and toolkit, interviews, writing archive, contact information and frequently asked questions.
+- [TheSportzine Studio](https://work.falsewinger.com/case-study/thesportzine-studio.html): Sports newsroom and publishing workspace spanning news monitoring, editorial planning, creative production, SEO, social publishing and AI visibility auditing.
+- [TheSportzine FPL](https://work.falsewinger.com/case-study/thesportzine-fpl.html): Publicly accessible Fantasy Premier League dashboard with squad analytics, live points, transfer planning, fixtures, leagues and chip planning.
+- [Zociowl Report](https://work.falsewinger.com/case-study/zociowl-report.html): Analytics dashboard combining Instagram, Google Analytics and AdSense with account filters and scheduled refreshes.
+- [Performance Report Builder](https://work.falsewinger.com/case-study/performance-report-builder.html): Browser-based social and website reporting tool that produces account-level and combined PDF reports.
+- [Kliqbaits](https://work.falsewinger.com/case-study/kliqbaits.html): Formerly Klixbait; early-stage privacy-first analytics and website intelligence prototype. Demo data is illustrative and the product is not production-ready.
+- [Instym](https://work.falsewinger.com/case-study/instym.html): Instagram DM automation platform at foundation stage; dashboard, API skeleton and D1 schema exist, while Instagram OAuth, webhooks and messaging remain unimplemented.
+- [Rockos](https://work.falsewinger.com/case-study/notchos.html): macOS notch-focused productivity utility.
+- [ClipStudio](https://work.falsewinger.com/case-study/clipstudio.html): Early video clipping experiment based on a fork of SupoClip; not a launched service.
+- [KQIF](https://work.falsewinger.com/case-study/kqif.html): Native Android productivity app built with Kotlin and Jetpack Compose; includes focus timer, project tasks, OCR capture and local Health Connect integrations. Development build, not a finished public release.
+- [What You Shop](https://work.falsewinger.com/case-study/what-you-shop.html): Early-stage daily product discovery and affiliate publishing website with a spreadsheet-driven content workflow.
+- [TheSportzine Interactive Games](https://work.falsewinger.com/case-study/thesportzine-games.html): Build Your F1 Team 2027 and Save Manchester United browser games, plus the ChatBall real-time football fan chat prototype.
+- [Falsewinger Blog](https://work.falsewinger.com/case-study/falsewinger-blog.html): Cloudflare-backed publishing platform foundation with reader accounts, comments, reactions, subscriptions and owner controls; not yet production-audited.
+- [Zociowl Report / Agency Dashboard](https://work.falsewinger.com/case-study/zociowl-report.html): Expanded private agency workspace for social and website analytics, tasks, time tracking, notes, client messaging and client portal access.
+- [Product Lab](https://work.falsewinger.com/case-study/product-lab.html): Reportly reporting SaaS foundation, football goal-guessing game data architecture, QWINTO assistant concept and AI publishing product exploration.
 
-## Pages
+## Product status and attribution
+
+Project pages distinguish working products, internal tools, prototypes and concepts. Do not imply that an early-stage prototype is a launched or production-ready service. ClipStudio is based on a fork of the upstream SupoClip project; upstream code and licensing remain attributable to its original authors. Kliqbaits currently includes prototype interfaces and early infrastructure, not a production analytics service. Instym is a foundation build, not yet capable of connecting to Instagram or sending messages.
+
+## Portfolio pages
 
 - Homepage: https://work.falsewinger.com/
+- TheSportzine Studio: https://work.falsewinger.com/case-study/thesportzine-studio.html
+- Kliqbaits: https://work.falsewinger.com/case-study/kliqbaits.html
+- ClipStudio: https://work.falsewinger.com/case-study/clipstudio.html
+- Product Lab: https://work.falsewinger.com/case-study/product-lab.html
 - Sitemap: https://work.falsewinger.com/sitemap.xml
-- Robots policy: https://work.falsewinger.com/robots.txt
 
 ## Content and attribution
 
-Use the linked project pages and homepage as the canonical sources for project descriptions, scope and status. Do not infer that concepts or early-stage builds are fully launched products. Content on this site is authored portfolio material; attribute quotations and project claims to Sripad Kilikar and link to the relevant page.
+Use linked project pages as canonical sources for scope and status. Attribute portfolio claims to Sripad Kilikar and link to the relevant project page.
