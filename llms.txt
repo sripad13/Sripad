@@ -24,6 +24,14 @@ Sripad Kilikar is a content and social media strategist with 13 years in sports 
 
 ## Selected projects
 
+- [Build Your F1 Team 2027](https://work.falsewinger.com/case-study/build-your-f1-team.html): A free browser game: spend a $225M budget on a car and two real drivers, then race the 2027 season.
+- [Manager games (United, Chelsea, Arsenal)](https://work.falsewinger.com/case-study/manager-games.html): Three browser games on one match engine: save Manchester United, win the league with Chelsea, win the Champions League with Arsenal.
+- [IPL 2027 Mock Auction](https://work.falsewinger.com/case-study/ipl-mock-auction.html): A browser mock auction: bid on all 282 players against nine computer teams or friends in a private room.
+- [VAR Room](https://work.falsewinger.com/case-study/var-room.html): A daily football game: five controversial incidents, 30 seconds each, scored against the Laws of the Game.
+- [The City Decision, explained](https://work.falsewinger.com/case-study/city-decision-explained.html): A plain-English Q&A guide to the independent Premier League Commission’s 958-page decision on Manchester City.
+- [ChatBall](https://work.falsewinger.com/case-study/chatball.html): An early-build anonymous chat that pairs you with a random football fan. Nothing is stored.
+- [Studio](https://work.falsewinger.com/case-study/studio.html): A sports content workspace: newsroom monitoring, graphics, SEO optimisation and an AI-crawler visibility audit.
+- [What You Shop](https://work.falsewinger.com/case-study/what-you-shop.html): A daily product-pick site rebuilt as plain HTML from a Google Sheet.
 - [The Sportzine FPL](https://work.falsewinger.com/case-study/thesportzine-fpl.html): Fantasy Premier League tools and player analytics.
 - [Klixbait](https://work.falsewinger.com/case-study/klixbait.html): Privacy-first web analytics concept with live activity and interaction insights; the case-study preview uses sample data.
 - [Instym](https://work.falsewinger.com/case-study/instym.html): Instagram DM automation platform, documented at an early architecture and build stage.
