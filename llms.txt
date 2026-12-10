@@ -55,6 +55,11 @@ Selected career evidence:
 - [Instym](https://work.falsewinger.com/case-study/instym.html): Instagram DM automation platform at foundation stage; dashboard, API skeleton and D1 schema exist, while Instagram OAuth, webhooks and messaging remain unimplemented.
 - [Rockos](https://work.falsewinger.com/case-study/notchos.html): macOS notch-focused productivity utility.
 - [ClipStudio](https://work.falsewinger.com/case-study/clipstudio.html): Early video clipping experiment based on a fork of SupoClip; not a launched service.
+- [KQIF](https://work.falsewinger.com/case-study/kqif.html): Native Android productivity app built with Kotlin and Jetpack Compose; includes focus timer, project tasks, OCR capture and local Health Connect integrations. Development build, not a finished public release.
+- [What You Shop](https://work.falsewinger.com/case-study/what-you-shop.html): Early-stage daily product discovery and affiliate publishing website with a spreadsheet-driven content workflow.
+- [TheSportzine Interactive Games](https://work.falsewinger.com/case-study/thesportzine-games.html): Build Your F1 Team 2027 and Save Manchester United browser games, plus the ChatBall real-time football fan chat prototype.
+- [Falsewinger Blog](https://work.falsewinger.com/case-study/falsewinger-blog.html): Cloudflare-backed publishing platform foundation with reader accounts, comments, reactions, subscriptions and owner controls; not yet production-audited.
+- [Zociowl Report / Agency Dashboard](https://work.falsewinger.com/case-study/zociowl-report.html): Expanded private agency workspace for social and website analytics, tasks, time tracking, notes, client messaging and client portal access.
 - [Product Lab](https://work.falsewinger.com/case-study/product-lab.html): Reportly reporting SaaS foundation, football goal-guessing game data architecture, QWINTO assistant concept and AI publishing product exploration.
 
 ## Product status and attribution
