@@ -24,21 +24,21 @@ Sripad Kilikar is a content and social media strategist with 13 years in sports 
 
 ## Selected projects
 
-- [Build Your F1 Team 2027](https://work.falsewinger.com/case-study/build-your-f1-team.html): A free browser game: spend a $225M budget on a car and two real drivers, then race the 2027 season.
-- [Manager games (United, Chelsea, Arsenal)](https://work.falsewinger.com/case-study/manager-games.html): Three browser games on one match engine: save Manchester United, win the league with Chelsea, win the Champions League with Arsenal.
-- [IPL 2027 Mock Auction](https://work.falsewinger.com/case-study/ipl-mock-auction.html): A browser mock auction: bid on all 282 players against nine computer teams or friends in a private room.
+- [F1 Manager Browser Game](https://work.falsewinger.com/case-study/build-your-f1-team.html): A free browser game: spend a $225M budget on a car and two real drivers, then race the 2027 season.
+- [Football Browser Games (United, Chelsea, Arsenal)](https://work.falsewinger.com/case-study/manager-games.html): Three browser games on one match engine: save Manchester United, win the league with Chelsea, win the Champions League with Arsenal.
+- [IPL Mock Auction Draft](https://work.falsewinger.com/case-study/ipl-mock-auction.html): A browser mock auction: bid on all 282 players against nine computer teams or friends in a private room.
 - [VAR Room](https://work.falsewinger.com/case-study/var-room.html): A daily football game: five controversial incidents, 30 seconds each, scored against the Laws of the Game.
 - [The City Decision, explained](https://work.falsewinger.com/case-study/city-decision-explained.html): A plain-English Q&A guide to the independent Premier League Commission’s 958-page decision on Manchester City.
 - [ChatBall](https://work.falsewinger.com/case-study/chatball.html): An early-build anonymous chat that pairs you with a random football fan. Nothing is stored.
-- [Studio](https://work.falsewinger.com/case-study/studio.html): A sports content workspace: newsroom monitoring, graphics, SEO optimisation and an AI-crawler visibility audit.
+- [News Desk](https://work.falsewinger.com/case-study/studio.html): A sports content workspace: newsroom monitoring, graphics, SEO optimisation and an AI-crawler visibility audit.
 - [What You Shop](https://work.falsewinger.com/case-study/what-you-shop.html): A daily product-pick site rebuilt as plain HTML from a Google Sheet.
-- [The Sportzine FPL](https://work.falsewinger.com/case-study/thesportzine-fpl.html): Fantasy Premier League tools and player analytics.
+- [FPL Helper](https://work.falsewinger.com/case-study/thesportzine-fpl.html): Fantasy Premier League tools and player analytics.
 - [Klixbait](https://work.falsewinger.com/case-study/klixbait.html): Privacy-first web analytics concept with live activity and interaction insights; the case-study preview uses sample data.
 - [Instym](https://work.falsewinger.com/case-study/instym.html): Instagram DM automation platform, documented at an early architecture and build stage.
 - [Reel Kitchen](https://work.falsewinger.com/case-study/reel-kitchen.html): A concept for turning short-form cooking videos into structured recipes and ingredient-led cooking suggestions.
-- [Rockos](https://work.falsewinger.com/case-study/notchos.html): A Mac notch-focused utility.
+- [QWINTO](https://work.falsewinger.com/case-study/notchos.html): A Mac notch-focused utility.
 - [Performance Report Builder](https://work.falsewinger.com/case-study/performance-report-builder.html): Browser-based performance report builder.
-- [Zociowl Report](https://work.falsewinger.com/case-study/zociowl-report.html): Social and website performance reporting dashboard.
+- [All-in-One Client Management](https://work.falsewinger.com/case-study/zociowl-report.html): Social and website performance reporting dashboard.
 - [Sportskeeda](https://work.falsewinger.com/case-study/sportskeeda.html): Sports editorial and content work.
 - [The Sportzine](https://work.falsewinger.com/case-study/the-sportzine.html): Football publication and editorial project.
 - [FindYogi](https://work.falsewinger.com/case-study/find-yogi.html): Organic traffic up 3,000% in three months through blog content and articles on other sites.
