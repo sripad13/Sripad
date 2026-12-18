@@ -144,11 +144,8 @@ main{display:block}
 /* eyebrow pills */
 .eyebrow{display:inline-block;font:600 12px/1 var(--body);letter-spacing:.02em;padding:8px 13px;border-radius:999px;background:var(--head);color:var(--bg);margin-bottom:16px}
 /* warm sheet */
-.band-warm{
- --bg:#f6f0e4;--card:#fffdf8;--card2:#f3ecdf;--line:#e6dccb;--head:#211c17;--text:#3c342c;--muted:#7b6f61;
- --accent:#5f8500;--accent-text:#56780a;--accent-ink:#fffdf8;--accent-soft:rgba(95,133,0,.12);--shadow:0 24px 50px -24px rgba(90,62,28,.28);
- color-scheme:light;background:var(--bg);color:var(--text);border-radius:44px 44px 0 0;margin-top:-56px;padding-top:96px;padding-bottom:40px;
- box-shadow:0 -30px 60px rgba(0,0,0,.25)}
+.band-warm{background:var(--bg2);color:var(--text);border-radius:44px 44px 0 0;margin-top:-56px;padding-top:96px;padding-bottom:40px;box-shadow:0 -30px 60px rgba(0,0,0,.25)}
+:root[data-theme="light"] .band-warm{box-shadow:0 -24px 50px rgba(60,45,30,.08)}
 .band-warm .content-section{margin-bottom:110px}
 .band-warm :is(.impact-feature,.impact-card,.edge-row,.archive-grid,.bcard,.skill-group,.contact-panel,.faq-item,.pm-block){border-color:transparent;box-shadow:0 1px 0 rgba(80,55,25,.05),0 20px 44px -26px rgba(90,62,28,.32)}
 .band-warm .edge-list{gap:16px}
@@ -661,7 +658,7 @@ main{display:block}
 
 <section class="content-section logos-sec" id="writing">
   <div class="section-head"><div><h2>Bylines <span class="lime-highlight">&amp;</span> publications.</h2></div></div>
-  <div class="logo-row"><a class="logo-item" href="https://muckrack.com/falsewinger" target="_blank" rel="noopener" style="--brand:#2a7de1" title="Muck Rack"><svg viewBox="0 0 220 48" role="img" aria-label="Muck Rack"><text x="110" y="33" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="30" letter-spacing="-.5" fill="currentColor"><tspan font-weight="800">muck</tspan><tspan font-weight="400">rack</tspan></text></svg></a><a class="logo-item" href="https://www.sportskeeda.com/author/sripad" target="_blank" rel="noopener" style="--brand:#e8262b" title="Sportskeeda"><img src="assets/img/logos/sportskeeda.png" alt="Sportskeeda" loading="lazy" decoding="async"></a><a class="logo-item" href="https://www.sportsdunia.com/" target="_blank" rel="noopener" style="--brand:#458ac6" title="Sports Dunia"><img src="assets/img/logos/sportsdunia.svg" alt="Sports Dunia" loading="lazy" decoding="async"></a><a class="logo-item" href="https://www.profootballnetwork.com/author/skilikar/" target="_blank" rel="noopener" style="--brand:#ffffff" title="PFSN"><img src="assets/img/logos/pfsn.png" alt="PFSN" loading="lazy" decoding="async" class="tall"></a><a class="logo-item" href="https://thesportzine.com/author/sripad13/" target="_blank" rel="noopener" style="--brand:#ffee00" title="The Sportzine"><img src="assets/img/logos/the-sportzine.png" alt="The Sportzine" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readliverpoolfc.com/author/sripad48gmail-com/" target="_blank" rel="noopener" style="--brand:#c8102e" title="Read Liverpool"><img src="assets/img/logos/read-liverpool.png" alt="Read Liverpool" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readmanutd.com/author/sripad48gmail-com" target="_blank" rel="noopener" style="--brand:#da291c" title="Read Man Utd"><img src="assets/img/logos/read-man-utd.png" alt="Read Man Utd" loading="lazy" decoding="async"></a><span class="logo-item" tabindex="0" style="--brand:#6cabdd" title="Read Man City"><img src="assets/img/logos/read-man-city.png" alt="Read Man City" loading="lazy" decoding="async"></span><span class="logo-item" tabindex="0" style="--brand:#e10600" title="Read Motorsport"><img src="assets/img/logos/read-motorsport.png" alt="Read Motorsport" loading="lazy" decoding="async"></span></div>
+  <div class="logo-row"><a class="logo-item" href="https://thesportzine.com/author/sripad13/" target="_blank" rel="noopener" title="The Sportzine"><img class="lg-d" src="assets/img/logos/the-sportzine.png" alt="The Sportzine" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/the-sportzine-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item" href="https://www.sportskeeda.com/author/sripad" target="_blank" rel="noopener" title="Sportskeeda"><img class="lg-d" src="assets/img/logos/sportskeeda.png" alt="Sportskeeda" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/sportskeeda.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item tall" href="https://www.profootballnetwork.com/author/skilikar/" target="_blank" rel="noopener" title="PFSN"><img class="lg-d" src="assets/img/logos/pfsn.png" alt="PFSN" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/pfsn-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readliverpoolfc.com/author/sripad48gmail-com/" target="_blank" rel="noopener" title="Read Liverpool"><img class="lg-d" src="assets/img/logos/read-liverpool.png" alt="Read Liverpool" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/read-liverpool-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readmanutd.com/author/sripad48gmail-com" target="_blank" rel="noopener" title="Read Man Utd"><img class="lg-d" src="assets/img/logos/read-man-utd.png" alt="Read Man Utd" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/read-man-utd-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readmancity.com/author/sripad48gmail-com/" target="_blank" rel="noopener" title="Read Man City"><img class="lg-d" src="assets/img/logos/read-man-city.png" alt="Read Man City" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/read-man-city-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item" href="https://readmotorsport.com/author/sripad48gmail-com/" target="_blank" rel="noopener" title="Read Motorsport"><img class="lg-d" src="assets/img/logos/read-motorsport.png" alt="Read Motorsport" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/read-motorsport-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-item wide" href="https://www.sportsdunia.com/authors/sripad" target="_blank" rel="noopener" title="Sports Dunia"><img class="lg-d" src="assets/img/logos/sportsdunia.svg" alt="Sports Dunia" loading="lazy" decoding="async"><img class="lg-l" src="assets/img/logos/sportsdunia-light.svg" alt="" aria-hidden="true" loading="lazy" decoding="async"></a><a class="logo-more" href="https://muckrack.com/falsewinger" target="_blank" rel="noopener">and more</a></div>
 </section>
 
 <section class="content-section" id="faq">
@@ -722,14 +719,18 @@ main{display:block}
 #deskLink.desk-btn{display:inline-flex;align-items:center;padding:12px 20px;border-radius:999px;background:var(--accent);color:var(--ink,#111407);font:700 14px/1 var(--label);text-decoration:none;letter-spacing:.01em}
 #deskLink.desk-btn:hover{filter:brightness(1.08)}
 /* bylines as logos */
-.logo-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.logo-item{display:flex;align-items:center;justify-content:center;height:112px;padding:0 26px;border:1px solid #2a2a2e;border-radius:16px;background:#151517;color:rgba(255,255,255,.42);outline:0;transition:color .25s,border-color .25s,background .25s}
-.logo-item img,.logo-item svg{display:block;max-width:100%;max-height:40px;width:auto;height:auto;filter:brightness(0) invert(1);opacity:.42;transition:filter .3s,opacity .3s}
-.logo-item svg{width:100%;max-width:210px;max-height:none;filter:none;opacity:1}
-.logo-item img.tall{max-height:66px}
-.logo-item:hover,.logo-item:focus-visible,.logo-item:active,.logo-item.on{color:var(--brand);border-color:color-mix(in srgb,var(--brand) 70%,#151517);background:#111113}
-.logo-item:hover img,.logo-item:focus-visible img,.logo-item:active img,.logo-item.on img{filter:none;opacity:1}
-@media(max-width:700px){.logo-row{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-item{height:88px;padding:0 16px}.logo-item img{max-height:30px}.logo-item img.tall{max-height:50px}}
+.logo-row{display:flex;flex-wrap:wrap;align-items:center;gap:30px 52px}
+.logo-item{display:flex;align-items:center;outline:0}
+.logo-item img{display:block;height:34px;width:auto;max-width:100%;filter:brightness(0) invert(1);opacity:.4;transition:filter .3s,opacity .3s}
+.logo-item.tall img{height:58px}
+.logo-item.wide img{height:20px}
+.logo-item .lg-l{display:none}
+:root[data-theme="light"] .logo-item .lg-d{display:none}
+:root[data-theme="light"] .logo-item .lg-l{display:block;filter:brightness(0);opacity:.32}
+.logo-item:hover img,.logo-item:focus-visible img,.logo-item:active img,.logo-item.on img,:root[data-theme="light"] .logo-item:hover .lg-l,:root[data-theme="light"] .logo-item:focus-visible .lg-l,:root[data-theme="light"] .logo-item.on .lg-l{filter:none;opacity:1}
+.logo-more{font:700 15px/1 var(--label);letter-spacing:.02em;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px;transition:color .25s,border-color .25s}
+.logo-more:hover,.logo-more:focus-visible{color:var(--accent);border-color:var(--accent)}
+@media(max-width:700px){.logo-row{gap:26px 34px}.logo-item img{height:24px}.logo-item.tall img{height:42px}.logo-item.wide img{height:15px}}
 </style>
 <script>
 (function(){
