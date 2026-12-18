@@ -78,7 +78,7 @@ summary{font:600 19px/1.3 var(--body);text-transform:none}
 .desk{cursor:pointer;outline:none;transition:opacity .25s}
 .desk .fig{transition:transform .3s;transform-box:fill-box;transform-origin:50% 100%}
 .desk:hover .fig,.desk:focus-visible .fig{transform:translateY(-4px)}
-.desk.on .fig-b{fill:var(--accent)}
+
 .desk.on .fig{animation:deskBob 1.4s ease-in-out infinite}
 .desk.on .mn-line{stroke:var(--accent);opacity:1}
 @keyframes deskBob{50%{transform:translateY(-5px)}}
@@ -172,6 +172,26 @@ main{display:block}
  .band-warm{border-radius:30px 30px 0 0;padding-top:70px}
  .band-warm .content-section{margin-bottom:76px}
 }
+
+.sx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sx-card{background:var(--card);border-radius:22px;padding:24px;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(80,55,25,.05),0 20px 44px -26px rgba(90,62,28,.32)}
+.sx-card h3{font:400 22px/1.15 'Newzine SemiBold',var(--display);text-transform:none;margin:0 0 6px;color:var(--head)}
+.sx-lead{color:var(--muted);font-size:14.5px;line-height:1.5;margin:0 0 18px}
+.sx-proof{margin:auto 0 14px;font-size:14px;color:var(--text);line-height:1.4}.sx-proof b{display:block;font:400 32px/1.05 var(--display);color:var(--accent-text);margin-bottom:4px}
+.sx-tools{margin:0;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;line-height:1.55;color:var(--muted)}
+.sx-extra{margin-top:22px;display:grid;gap:6px}.sx-extra p{margin:0;font-size:13.5px;color:var(--muted)}.sx-extra b{color:var(--head);font-weight:600;margin-right:8px}
+.band-warm .archive-item{padding:16px 4px}
+@media(max-width:900px){.sx-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.sx-grid{grid-template-columns:1fr}}
+
+.desk-floor{background:radial-gradient(120% 90% at 50% 10%,#2a2622,#141315);padding:22px 14px}
+.desk .spot{opacity:0;transition:opacity .35s}.desk.on .spot{opacity:1}
+.desk .shirt,.desk .arm{transition:fill .3s,stroke .3s}
+.desk.on .shirt{fill:#c8ff00}.desk.on .arm{stroke:#a8d600}
+.desk .scr{transition:filter .3s}.desk:not(.on) .scr{filter:saturate(.55) brightness(.8)}
+.pill{cursor:pointer}.pill rect{fill:#fffaf0;stroke:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}.pill text{fill:#211c17;font:12px var(--body)}.pill .pill-tip{fill:#fffaf0}
+.pill.on rect,.pill.on .pill-tip{fill:#c8ff00}.pill.on text{fill:#111407}
+@media(max-width:650px){.pill{display:none}}
 </style>
 <link rel="icon" type="image/webp" href="data:image/webp;base64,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">
 <link rel="canonical" href="https://work.falsewinger.com/">
@@ -366,7 +386,7 @@ main{display:block}
 <symbol id="b-th" viewBox="0 0 24 24"><path d="M16.7 11.1l-.4-.2c-.2-3.4-2.1-5.3-5.2-5.3-1.9 0-3.4.8-4.4 2.3l1.7 1.2c.7-1.1 1.8-1.3 2.7-1.3 1.1 0 1.9.3 2.4.9.4.4.6 1 .7 1.8-.9-.2-1.9-.2-3-.2-3 .2-4.9 1.9-4.8 4.3.1 1.2.7 2.3 1.7 2.9.9.6 2 .9 3.2.8 1.6-.1 2.8-.7 3.6-1.7.6-.8 1-1.8 1.2-3 .7.4 1.3 1 1.6 1.7.5 1.2.6 3.2-1.1 4.9-1.5 1.5-3.2 2.1-5.9 2.1-3 0-5.2-1-6.7-2.8C3.4 17.7 2.7 15.2 2.6 12c.1-3.2.8-5.7 2.2-7.5C6.3 2.7 8.5 1.7 11.5 1.7c3 0 5.3 1 6.8 2.8.8.9 1.3 2 1.7 3.3l2-.5c-.4-1.6-1.1-3-2.1-4.1C18 1.2 15.2 0 11.5 0 7.9 0 5.1 1.2 3.2 3.5 1.5 5.6.6 8.4.6 12c0 3.6.9 6.4 2.6 8.5C5.1 22.8 7.9 24 11.5 24c3.2 0 5.4-.8 7.3-2.7 2.4-2.4 2.3-5.4 1.5-7.2-.6-1.4-1.7-2.4-3.6-3z"/></symbol>
 </svg>
 
-<header class="topnav"><a class="brand" href="#about" aria-label="Sripad Kilikar, back to top"><span class="brand-dot"></span>Sripad Kilikar</a><nav class="rail" aria-label="Section navigation"><a href="#work">Work</a><a href="#services">Strategy</a><a href="#writing">Writing</a><a href="#ai">Builds</a><a href="#toolkit">Toolkit</a><a href="#faq">FAQ</a></nav><div class="nav-end"><button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle light and dark theme"><svg class="i moon"><use href="#i-moon"/></svg><svg class="i sun"><use href="#i-sun"/></svg></button><a class="nav-cta" href="#contact">Contact me</a></div></header>
+<header class="topnav"><a class="brand" href="#about" aria-label="Sripad Kilikar, back to top"><span class="brand-dot"></span>Sripad Kilikar</a><nav class="rail" aria-label="Section navigation"><a href="#work">Work</a><a href="#services">Strategy</a><a href="#writing">Writing</a><a href="#ai">Builds</a><a href="#faq">FAQ</a></nav><div class="nav-end"><button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle light and dark theme"><svg class="i moon"><use href="#i-moon"/></svg><svg class="i sun"><use href="#i-sun"/></svg></button><a class="nav-cta" href="#contact">Contact me</a></div></header>
 <div class="shell">
 
 <main>
@@ -374,7 +394,7 @@ main{display:block}
 <section class="hero content-section" id="about">
   <div class="identity"><h1>Sripad Kilikar</h1><div class="identity-meta"><div class="handle">Your next</div><div class="role-window" aria-label="Your next Launch Strategist, Content Strategist, Growth Manager, Social Media Strategist, Scriptwriter, Content Lead, AI Product Manager, AI Tool Builder"><div class="role-stack"><span>Launch Strategist</span><span>Content Strategist</span><span>Growth Manager</span><span>Social Media Strategist</span><span>Scriptwriter</span><span>Content Lead</span><span>AI Product Manager</span><span>AI Tool Builder</span><span>Launch Strategist</span></div></div></div></div>
   <h2><span class="hl">Making stories work.</span> <span class="hl accent">Building what’s next.</span></h2>
-  <div class="hero-copy"><p>Content and social strategist with 13 years in sports media, tech, lifestyle and iGaming. I have grown social channels past 5 million followers, run all 104 matches of the 2026 World Cup for ZEE Unite8Sports, led freelance writer pools of 30+, and turned search data into steady traffic. I also build AI tools of my own: Studio, a multi-brand dashboard, Rockos and a run of football games.</p></div>
+  <div class="hero-copy"><p>Content and social strategist with 13 years in sports media, tech, lifestyle and iGaming. I grow audiences, run launches and build AI tools of my own.</p></div>
   <div class="hero-actions"><a class="btn-primary" href="#cv-dialog" data-cv-open><svg class="i"><use href="#i-down"/></svg>Download CV</a><a class="btn-ghost" href="#contact"><svg class="i"><use href="#i-send"/></svg>Contact me</a></div>
   <div class="socials hero-socials">
       <a href="https://www.linkedin.com/in/falsewinger" aria-label="LinkedIn"><svg class="f"><use href="#b-in"/></svg></a>
@@ -405,7 +425,6 @@ main{display:block}
       <p class="desk-kicker" id="deskKicker">Desk 1 of 8</p>
       <h3 id="deskRole">Launch Strategist</h3>
       <p class="desk-metric"><b id="deskMetric">104</b> <span id="deskLine"></span></p>
-      <p class="desk-sub" id="deskSub"></p>
       <div class="desk-actions"><button type="button" id="deskPrev" aria-label="Previous role">←</button><button type="button" id="deskNext" aria-label="Next role">→</button><a id="deskLink" href="#work">See the proof →</a></div>
     </div>
   </div>
@@ -420,9 +439,6 @@ main{display:block}
     <div class="if-body">
       <span class="if-kicker">FIFA World Cup 2026 · ZEE Unite8Sports with mktgstack</span>
       <h3>Every match of a 48-team World Cup, from plan to publish.</h3>
-      <p>Calendar, copy, design briefs and publishing for all 104 matches, with no gaps on multi-game days.</p>
-      <div class="kw"><span>Social strategy</span><span>Content calendar</span><span>Live coverage</span><span>Instagram</span><span>Agency · mktgstack</span></div>
-      <div class="if-facts"><div><b>104</b><span>Matches covered</span></div><div><b>48</b><span>Teams</span></div><div><b>1</b><span>Content calendar for the whole campaign</span></div></div>
       <a class="more" href="https://work.falsewinger.com/case-study/world-cup-2026">Read the case study →</a>
     </div>
   </article>
@@ -431,8 +447,6 @@ main{display:block}
       <div class="ic-metric">4.5M+</div>
       <div class="ic-label">Followers grown</div>
       <h3>Growing Sportskeeda’s social audience</h3>
-      <p>Monthly calendars, trend-led topics, a 30+ writer pool and big-event coverage.</p>
-      <div class="kw"><span>Social media</span><span>Google Trends</span><span>CrowdTangle</span><span>Freelance team</span></div>
       <div class="ic-who"><span>Sportskeeda</span><span>2016–2018</span></div>
       <a class="more" href="https://work.falsewinger.com/case-study/sportskeeda">Read the case study →</a>
     </article>
@@ -440,8 +454,6 @@ main{display:block}
       <div class="ic-metric">750,000+</div>
       <div class="ic-label">Followers on three accounts in about a year</div>
       <h3>From one-person operation to a team of eight</h3>
-      <p>Three Facebook and Twitter accounts grown solo, then a team hired and trained.</p>
-      <div class="kw"><span>Facebook</span><span>Twitter</span><span>Community</span><span>Team building</span></div>
       <div class="ic-who"><span>ViralFooty</span><span>2013–2015</span></div>
       <a class="more" href="https://work.falsewinger.com/case-study/viral-footy">Read the case study →</a>
     </article>
@@ -449,8 +461,6 @@ main{display:block}
       <div class="ic-metric">+3,000%</div>
       <div class="ic-label">Organic traffic in three months</div>
       <h3>Search-led growth for a tech start-up</h3>
-      <p>SEO articles, guest posts and funnel copy, revised against performance data.</p>
-      <div class="kw"><span>SEO</span><span>Backlinks</span><span>Funnel copy</span><span>Organic growth</span></div>
       <div class="ic-who"><span>FindYogi · Tech start-up</span><span>2016</span></div>
       <a class="more" href="https://work.falsewinger.com/case-study/find-yogi">Read the case study →</a>
     </article>
@@ -458,8 +468,6 @@ main{display:block}
       <div class="ic-metric">50,000+</div>
       <div class="ic-label">Followers in a year</div>
       <h3>Building a publication on credibility</h3>
-      <p>Original sourcing and context over rumour, with a social plan built on exclusives.</p>
-      <div class="kw"><span>Founder</span><span>Original reporting</span><span>X growth</span><span>Audience</span></div>
       <div class="ic-who"><span>The Sportzine · Founder</span><span>2023–now</span></div>
       <a class="more" href="https://work.falsewinger.com/case-study/the-sportzine">Read the case study →</a>
     </article>
@@ -467,8 +475,6 @@ main{display:block}
       <div class="ic-metric">100+</div>
       <div class="ic-label">SEO articles in 90 days</div>
       <h3>A content engine for a lifestyle app</h3>
-      <p>SEO articles to acquire users, email, CRM and push messaging to retain them.</p>
-      <div class="kw"><span>SEO</span><span>Email</span><span>CRM</span><span>Push notifications</span></div>
       <div class="ic-who"><span>STYL · Salon-booking app</span><span>2015</span></div>
       <a class="more" href="https://work.falsewinger.com/case-study/styl">Read the case study →</a>
     </article>
@@ -476,8 +482,6 @@ main{display:block}
       <div class="ic-metric">~8,000</div>
       <div class="ic-label">Bylines (nearly 8,000) on a verified profile</div>
       <h3>A byline record you can check</h3>
-      <p>A verified Muck Rack profile of published work in one place.</p>
-      <div class="kw"><span>Journalism</span><span>Bylines</span><span>Muck Rack</span></div>
       <div class="ic-who"><span>Muck Rack</span><span>Verified</span></div>
       <a class="more" href="https://muckrack.com/falsewinger" target="_blank" rel="noopener">See the profile →</a>
     </article>
@@ -487,49 +491,22 @@ main{display:block}
 
 <section class="content-section" id="services">
   <span class="eyebrow">What I do</span>
-  <div class="section-head"><div><h2>Strategy meets <span class="lime-highlight">execution</span>.</h2></div><p class="section-note">What I do, and what it has produced.</p></div>
-  <div class="edge-list">
-    <div class="edge-row">
-      <div><h3>Content strategy</h3><p class="lead">High-volume publishing run on content calendars, trend-led topic planning and vetted writers.</p><div class="kw"><span>Editorial calendars</span><span>Content planning</span><span>Freelance management</span><span>Trend research</span></div></div>
-      <ul class="edge-proof"><li>Led a freelance pool of <b>30+ writers</b> at Sportskeeda</li><li>Topics planned with <b>Google Trends</b> and <b>CrowdTangle</b></li><li><b>25,000+</b> articles authored and edited</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>Social media strategy</h3><p class="lead">Real-time trend coverage and community building that turn passive reach into loyal followers.</p><div class="kw"><span>Community growth</span><span>Facebook</span><span>X</span><span>Instagram</span></div></div>
-      <ul class="edge-proof"><li><b>0 → 750,000+</b> followers on three accounts at ViralFooty</li><li><b>50,000+</b> followers in a year for The Sportzine</li><li><b>5M+</b> followers grown, <b>3B+</b> impressions across accounts</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>Launch strategy</h3><p class="lead">Tournament and launch execution from the content calendar to the final post.</p><div class="kw"><span>Live coverage</span><span>Campaign execution</span><span>Content calendar</span><span>Launch content</span></div></div>
-      <ul class="edge-proof"><li>Every one of <b>104</b> World Cup 2026 matches</li><li><b>96M+</b> views on the tournament</li><li>Calendar, copy, design briefs and publishing in one workflow</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>SEO and organic growth</h3><p class="lead">Keyword mapping and search-led articles, revised against performance data.</p><div class="kw"><span>Keyword research</span><span>Backlinks</span><span>Content optimisation</span><span>Search Console</span></div></div>
-      <ul class="edge-proof"><li><b>+3,000%</b> organic traffic in three months at FindYogi</li><li><b>100+</b> SEO articles for STYL</li><li>Search Console, Ahrefs, SEMrush, KWFinder</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>Journalism and interviews</h3><p class="lead">Original reporting that earns reach and gets access.</p><div class="kw"><span>Original reporting</span><span>Sports media</span><span>Bylines</span><span>Exclusives</span></div></div>
-      <ul class="edge-proof"><li>Interviewed <b>Alan Shearer, Shay Given, Paul Dickov, John Barnes</b></li><li>Articles shared by <b>John Terry, Gary Lineker, Declan Rice</b></li><li>Nearly <b>8,000</b> bylines on Muck Rack</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>Scriptwriting and copy</h3><p class="lead">Funnel copy and video scripts, plus X and LinkedIn content that builds a personal brand.</p><div class="kw"><span>Video scripts</span><span>Funnel copy</span><span>X and LinkedIn</span><span>iGaming content</span></div></div>
-      <ul class="edge-proof"><li>Long-form and short <b>video scripts</b></li><li><b>X and LinkedIn</b> content for personal brands</li><li>Email, CRM and push copy, and iGaming content strategy</li></ul>
-    </div>
-  </div>
-  <p class="edge-foot">Plus the tools I build to run all of this faster. <a href="#ai">See what I’ve built →</a></p>
+  <div class="section-head"><div><h2>Strategy meets <span class="lime-highlight">execution</span>.</h2></div><p class="section-note">What I do, the proof, and the tools I do it with.</p></div>
+  <div class="sx-grid"><div class="sx-card"><h3>Content strategy</h3><p class="sx-lead">Calendars, trend-led topics and vetted writers.</p><p class="sx-proof"><b>30+</b> writers led at Sportskeeda</p><p class="sx-tools">WordPress · Google Trends · CrowdTangle · Editing · Copywriting</p></div><div class="sx-card"><h3>Social media strategy</h3><p class="sx-lead">Real-time coverage that turns reach into followers.</p><p class="sx-proof"><b>0 → 750K+</b> followers at ViralFooty</p><p class="sx-tools">Meta Business Suite · Hootsuite · X Analytics · Instagram · Facebook</p></div><div class="sx-card"><h3>Launch strategy</h3><p class="sx-lead">From the content calendar to the final post.</p><p class="sx-proof"><b>104</b> World Cup 2026 matches, 96M+ views</p><p class="sx-tools">Content calendars · Live event coverage · Canva · Figma · CapCut</p></div><div class="sx-card"><h3>SEO and organic growth</h3><p class="sx-lead">Keyword mapping and search-led articles.</p><p class="sx-proof"><b>+3,000%</b> organic traffic at FindYogi</p><p class="sx-tools">Search Console · Google Analytics · Ahrefs · SEMrush · KWFinder · Yoast · Rank Math</p></div><div class="sx-card"><h3>Journalism and interviews</h3><p class="sx-lead">Original reporting that earns access.</p><p class="sx-proof"><b>~8,000</b> bylines on Muck Rack</p><p class="sx-tools">Interviews with Alan Shearer, Shay Given, Paul Dickov, John Barnes</p></div><div class="sx-card"><h3>Scriptwriting and copy</h3><p class="sx-lead">Video scripts, funnel copy and personal-brand content.</p><p class="sx-proof"><b>X + LinkedIn</b> content for personal brands</p><p class="sx-tools">Scriptwriting · Email, CRM and push copy · ElevenLabs · Claude · ChatGPT</p></div></div>
+  <div class="sx-extra"><p><b>Also</b> Photoshop · Adobe Firefly · Adobe Express · GitHub · Netlify · AdSense</p><p><b>Certified</b> Google Analytics · Google Data Analytics · HubSpot Content Marketing · SEMrush SEO Fundamentals</p><p><b>Languages</b> English · Hindi · Malayalam · Tamil · Konkani</p></div>
 </section>
 
 <section class="content-section" id="writing">
   <span class="eyebrow">Writing</span>
   <div class="section-head"><div><h2>Bylines <span class="lime-highlight">&amp;</span> publications.</h2></div></div>
   <div class="archive-grid">
-    <a class="archive-item" href="https://muckrack.com/falsewinger"><span class="source">Full portfolio · Verified</span><h3>Muck Rack</h3><span class="archive-description">Nearly 8,000 bylines in one place</span></a>
-    <a class="archive-item" href="https://www.sportskeeda.com/author/sripad"><span class="source">Since 2016</span><h3>Sportskeeda</h3><span class="archive-description">News, transfers, features and interviews</span></a>
-    <a class="archive-item" href="https://www.profootballnetwork.com/author/skilikar/"><span class="source">Football news &amp; analysis</span><h3>PFSN</h3><span class="archive-description">Football news and analysis</span></a>
-    <a class="archive-item" href="https://readliverpoolfc.com/author/sripad48gmail-com/"><span class="source">Liverpool coverage</span><h3>Read Liverpool</h3><span class="archive-description">Liverpool news and player ratings</span></a>
-    <a class="archive-item" href="https://readmanutd.com/author/sripad48gmail-com"><span class="source">Manchester United coverage</span><h3>Read Man Utd</h3><span class="archive-description">Manchester United news and analysis</span></a>
-    <a class="archive-item" href="https://thesportzine.com/author/sripad13/"><span class="source">Founder</span><h3>The Sportzine</h3><span class="archive-description">News and features on the site I built</span></a>
+    <a class="archive-item" href="https://muckrack.com/falsewinger"><span class="source">Full portfolio · Verified</span><h3>Muck Rack</h3></a>
+    <a class="archive-item" href="https://www.sportskeeda.com/author/sripad"><span class="source">Since 2016</span><h3>Sportskeeda</h3></a>
+    <a class="archive-item" href="https://www.profootballnetwork.com/author/skilikar/"><span class="source">Football news &amp; analysis</span><h3>PFSN</h3></a>
+    <a class="archive-item" href="https://readliverpoolfc.com/author/sripad48gmail-com/"><span class="source">Liverpool coverage</span><h3>Read Liverpool</h3></a>
+    <a class="archive-item" href="https://readmanutd.com/author/sripad48gmail-com"><span class="source">Manchester United coverage</span><h3>Read Man Utd</h3></a>
+    <a class="archive-item" href="https://thesportzine.com/author/sripad13/"><span class="source">Founder</span><h3>The Sportzine</h3></a>
   </div>
-  <p class="ghostwriting"><b>Ghostwriting:</b> I’ve also written for WSN, published under the site’s own bylines.</p>
-  <p class="ghostwriting interviews"><b>Interviews:</b> Alan Shearer, Shay Given, Paul Dickov, John Barnes. <b>Articles shared by:</b> John Terry, Gary Lineker, Declan Rice.</p>
 </section>
 
 <section class="content-section" id="ai">
@@ -544,86 +521,50 @@ main{display:block}
   <div class="bgrid" id="bgrid">
     <article class="bcard" data-cat="tools">
       <a class="bcard-art" href="case-study/studio.html" style="--g1:#4d4a22;--g2:#1d1c12" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Workspace</span><span class="bcard-name">Studio</span></a>
-      <div class="bcard-body"><h3>The sports desk, in one workspace.</h3><p>Newsroom monitoring, graphics, an article optimiser and an AI-crawler audit, built on Cloudflare Workers and D1.</p><div class="bcard-links"><a href="case-study/studio.html">Case study →</a><a href="https://studio.falsewinger.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>The sports desk, in one workspace.</h3><div class="bcard-links"><a href="case-study/studio.html">Case study →</a><a href="https://studio.falsewinger.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
     <article class="bcard" data-cat="games">
       <a class="bcard-art" href="case-study/build-your-f1-team.html" style="--g1:#5b2323;--g2:#1c1414" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Game</span><span class="bcard-name">F1 Team Builder</span></a>
-      <div class="bcard-body"><h3>Build a team, then race the real 2027 grid.</h3><p>Spend a $225M budget on a car and two real drivers, then race the 2027 season with live timing, pit calls and rain.</p><div class="bcard-links"><a href="case-study/build-your-f1-team.html">Case study →</a><a href="https://buildf1.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>Build a team, then race the real 2027 grid.</h3><div class="bcard-links"><a href="case-study/build-your-f1-team.html">Case study →</a><a href="https://buildf1.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
     <article class="bcard" data-cat="games">
       <a class="bcard-art" href="case-study/ipl-mock-auction.html" style="--g1:#3f3a63;--g2:#1a182a" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Game</span><span class="bcard-name">IPL Auction</span></a>
-      <div class="bcard-body"><h3>Bid on all 282 players. Beat nine rivals.</h3><p>A mock IPL 2027 auction with an auction-hall interface, private rooms for friends, auto-bidding and a scout report.</p><div class="bcard-links"><a href="case-study/ipl-mock-auction.html">Case study →</a><a href="https://iplauction.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>Bid on all 282 players. Beat nine rivals.</h3><div class="bcard-links"><a href="case-study/ipl-mock-auction.html">Case study →</a><a href="https://iplauction.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
     <article class="bcard" data-cat="games">
       <a class="bcard-art" href="case-study/var-room.html" style="--g1:#2c5a45;--g2:#14201a" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Daily game</span><span class="bcard-name">VAR Room</span></a>
-      <div class="bcard-body"><h3>Five incidents. Thirty seconds each. You make the call.</h3><p>A daily football game scored against the Laws of the Game, with animated replays and an offside-line tool.</p><div class="bcard-links"><a href="case-study/var-room.html">Case study →</a><a href="https://var.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>Five incidents. Thirty seconds each. You make the call.</h3><div class="bcard-links"><a href="case-study/var-room.html">Case study →</a><a href="https://var.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
     <article class="bcard" data-cat="games">
       <a class="bcard-art" href="case-study/chatball.html" style="--g1:#5a3d2a;--g2:#211a14" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Early build</span><span class="bcard-name">ChatBall</span></a>
-      <div class="bcard-body"><h3>One tap, one random football fan.</h3><p>An anonymous one-to-one chat that pairs you with another football fan. Nothing is stored.</p><div class="bcard-links"><a href="case-study/chatball.html">Case study →</a></div></div>
+      <div class="bcard-body"><h3>One tap, one random football fan.</h3><div class="bcard-links"><a href="case-study/chatball.html">Case study →</a></div></div>
     </article>
     <article class="bcard" data-cat="games">
       <a class="bcard-art" href="case-study/manager-games.html" style="--g1:#27425a;--g2:#141b22" tabindex="-1" aria-hidden="true"><span class="bcard-kind">3 games</span><span class="bcard-name">Manager games</span></a>
-      <div class="bcard-body"><h3>Save United, win with Chelsea, win Europe with Arsenal.</h3><p>Three games on one engine. Pick the XI, formation and tactics for every real 2026/27 fixture. Played by 40,000+ people (Man Utd), 2,500+ (Chelsea) and 1,000+ (Arsenal).</p><div class="bcard-links"><a href="case-study/manager-games.html">Case study →</a></div></div>
+      <div class="bcard-body"><h3>Save United, win with Chelsea, win Europe with Arsenal.</h3><div class="bcard-links"><a href="case-study/manager-games.html">Case study →</a></div></div>
     </article>
     <article class="bcard" data-cat="publishing">
       <a class="bcard-art" href="case-study/city-decision-explained.html" style="--g1:#2b4f66;--g2:#141d24" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Explainer</span><span class="bcard-name">City Decision</span></a>
-      <div class="bcard-body"><h3>A 958-page ruling in plain English.</h3><p>A Q&amp;A guide to the Premier League Commission’s decision on Manchester City, with a TL;DR on every question.</p><div class="bcard-links"><a href="case-study/city-decision-explained.html">Case study →</a><a href="https://mancity.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>A 958-page ruling in plain English.</h3><div class="bcard-links"><a href="case-study/city-decision-explained.html">Case study →</a><a href="https://mancity.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
     <article class="bcard" data-cat="tools">
       <a class="bcard-art" href="case-study/zociowl-report.html" style="--g1:#24423f;--g2:#171f20" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Analytics</span><span class="bcard-name">Multi-brand Dashboard</span></a>
-      <div class="bcard-body"><h3>Every account and site, on one page.</h3><p>A private dashboard bringing Instagram, Google Analytics and AdSense into one view, with filters, reporting and scheduled refreshes.</p><div class="bcard-links"><a href="case-study/zociowl-report.html">Case study →</a></div></div>
+      <div class="bcard-body"><h3>Every account and site, on one page.</h3><div class="bcard-links"><a href="case-study/zociowl-report.html">Case study →</a></div></div>
     </article>
     <article class="bcard" data-cat="tools">
       <a class="bcard-art" href="case-study/notchos.html" style="--g1:#343348;--g2:#171821" tabindex="-1" aria-hidden="true"><span class="bcard-kind">macOS app</span><span class="bcard-name">Rockos</span></a>
-      <div class="bcard-body"><h3>Your Mac’s notch, put to work.</h3><p>A personal app that turns the notch into a Pomodoro timer, music controller, battery monitor and a place for messages from your phone.</p><div class="bcard-links"><a href="case-study/notchos.html">Case study →</a></div></div>
+      <div class="bcard-body"><h3>Your Mac’s notch, put to work.</h3><div class="bcard-links"><a href="case-study/notchos.html">Case study →</a></div></div>
     </article>
     <article class="bcard" data-cat="tools">
       <a class="bcard-art" href="case-study/performance-report-builder.html" style="--g1:#283b55;--g2:#171f2d" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Reporting</span><span class="bcard-name">Report Builder</span></a>
-      <div class="bcard-body"><h3>Type in the numbers, print the report.</h3><p>A browser tool that turns entered social and website metrics into per-account pages and a combined PDF report.</p><div class="bcard-links"><a href="case-study/performance-report-builder.html">Case study →</a></div></div>
+      <div class="bcard-body"><h3>Type in the numbers, print the report.</h3><div class="bcard-links"><a href="case-study/performance-report-builder.html">Case study →</a></div></div>
     </article>
     <article class="bcard" data-cat="tools">
       <a class="bcard-art" href="case-study/thesportzine-fpl.html" style="--g1:#453a27;--g2:#211e18" tabindex="-1" aria-hidden="true"><span class="bcard-kind">Dashboard</span><span class="bcard-name">The Sportzine FPL</span></a>
-      <div class="bcard-body"><h3>Your FPL team, live and planned ahead.</h3><p>A Fantasy Premier League dashboard for squad planning, live points, rank, fixtures, transfer suggestions and price changes.</p><div class="bcard-links"><a href="case-study/thesportzine-fpl.html">Case study →</a><a href="https://fpl.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
+      <div class="bcard-body"><h3>Your FPL team, live and planned ahead.</h3><div class="bcard-links"><a href="case-study/thesportzine-fpl.html">Case study →</a><a href="https://fpl.thesportzine.com/" target="_blank" rel="noopener">Live ↗</a></div></div>
     </article>
   </div>
-  <div class="pm-block">
-  <h3 class="pm-title">Product thinking, <span class="lime-highlight">in four builds</span>.</h3>
-  <div class="edge-list">
-    <div class="edge-row">
-      <div><h3>One page instead of many tabs</h3><p class="lead">Checking several Instagram accounts, Google Analytics and AdSense one by one was eating my mornings.</p></div>
-      <ul class="edge-proof"><li>Decision: one login, one layout</li><li>Built: Instagram, GA and AdSense on one page</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>Blocks of focus, built into the notch</h3><p class="lead">Long pieces and match reports need uninterrupted focus, so the timer keeps each block a set length.</p></div>
-      <ul class="edge-proof"><li>Decision: timed focus with a daily streak</li><li>Built: six features in a Mac app</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>No login, just a manager ID</h3><p class="lead">Enter an FPL ID and see the squad, live points, rank and fixtures.</p></div>
-      <ul class="edge-proof"><li>Decision: no login, one thing to enter</li><li>Built: transfer suggestions within budget</li><li>Used by 1,000+ users</li></ul>
-    </div>
-    <div class="edge-row">
-      <div><h3>One workspace for the sports desk</h3><p class="lead">Finding a story, making a graphic, checking an article and auditing search visibility in one place.</p></div>
-      <ul class="edge-proof"><li>Decision: one workspace, not separate tools</li><li>Built: five tools, including an AI crawler audit</li></ul>
-    </div>
-  </div>
-  </div>
-</section>
-
-<section class="content-section" id="toolkit">
-  <span class="eyebrow">Toolkit</span>
-  <div class="section-head"><div><h2>Good work is a <span class="lime-highlight">process</span>.</h2></div></div>
-  <div class="skills-grid">
-    <div class="skill-group"><h3>Content &amp; editorial</h3><div class="chips"><span>Content strategy</span><span>Copywriting</span><span>Editing</span><span>Reporting &amp; interviews</span><span>Writer-team management</span><span>Scriptwriting</span><span>WordPress</span></div></div>
-    <div class="skill-group"><h3>Audience &amp; social</h3><div class="chips"><span>Content calendars</span><span>Community &amp; engagement</span><span>Live event coverage</span><span>Trend analysis</span><span>Meta Business Suite</span><span>CrowdTangle</span><span>Hootsuite</span><span>X Analytics</span><span>X (Twitter)</span><span>Facebook</span><span>Instagram</span></div></div>
-    <div class="skill-group"><h3>Search &amp; analytics</h3><div class="chips"><span>Google Search Console</span><span>Google Analytics</span><span>Ahrefs</span><span>SEMrush</span><span>KWFinder</span><span>Google Trends</span><span>Yoast</span><span>Rank Math</span><span>AdSense</span></div></div>
-    <div class="skill-group"><h3>AI &amp; build</h3><div class="chips"><span>Claude</span><span>ChatGPT</span><span>ElevenLabs</span><span>GitHub</span><span>Netlify</span></div></div>
-    <div class="skill-group"><h3>Creative tools</h3><div class="chips"><span>Photoshop</span><span>Canva</span><span>Adobe Express</span><span>Adobe Firefly</span><span>CapCut</span><span>Adobe Spark</span><span>Figma</span></div></div>
-  </div>
-  <div class="extras">
-    <div class="skill-group"><h3>Certifications</h3><div class="chips"><span>Google Analytics</span><span>Google Data Analytics</span><span>HubSpot Content Marketing</span><span>SEMrush SEO Fundamentals</span></div></div>
-    <div class="skill-group"><h3>Languages</h3><div class="chips"><span>English</span><span>Hindi</span><span>Malayalam</span><span>Tamil</span><span>Konkani</span></div></div>
-  </div>
+  
 </section>
 
 <section class="content-section" id="contact">
@@ -738,54 +679,115 @@ main{display:block}
 <script>
 (()=>{const svg=document.getElementById('deskSvg');if(!svg)return;
 const R=[
-["Launch Strategist","104","World Cup 2026 matches covered, every one, for ZEE Unite8Sports with mktgstack.","96M+ views on the tournament. Calendar, copy, design briefs and publishing in one workflow.","#work"],
-["Content Strategist","25,000+","articles authored and edited.","Topics planned with Google Trends and CrowdTangle, run on monthly content calendars.","#services"],
-["Growth Manager","+3,000%","organic traffic in three months at FindYogi.","Search-led articles, guest posts and funnel copy, revised against performance data.","#work"],
-["Social Media Strategist","4.5M+","followers grown for Sportskeeda.","0 → 750,000+ followers at ViralFooty, and 50,000+ in a year for The Sportzine.","#work"],
-["Scriptwriter","~8,000","bylines on a verified Muck Rack profile.","Long-form and short video scripts, funnel copy, and X and LinkedIn content for personal brands.","#services"],
-["Content Lead","30+","writers in the freelance pool I led at Sportskeeda.","At ViralFooty, from a one-person operation to a team of eight.","#services"],
-["AI Product Manager","4","builds, each shaped by one product decision.","One login, one layout. No login, one thing to enter. Five tools in one workspace.","#ai"],
-["AI Tool Builder","40,000+","people played the Man Utd manager game I built.","Studio, Rockos and a run of football games, built and shipped solo.","#ai"]];
-const W=118,H=59,NS='http://www.w3.org/2000/svg';
+["Launch Strategist","104","World Cup 2026 matches covered, every one, for ZEE Unite8Sports.","#work","cal","#3d5a80","papers"],
+["Content Strategist","25,000+","articles authored and edited.","#services","kanban","#2f6f6a","plant"],
+["Growth Manager","+3,000%","organic traffic in three months at FindYogi.","#work","bars","#b5563a","mug"],
+["Social Media Strategist","4.5M+","followers grown for Sportskeeda.","#work","social","#6b4c7a","phone"],
+["Scriptwriter","~8,000","bylines on a verified Muck Rack profile.","#services","script","#c08a2e","lamp"],
+["Content Lead","30+","writers in the freelance pool I led at Sportskeeda.","#services","team","#4c5a6b","plant"],
+["AI Product Manager","4","builds, each shaped by one product decision.","#ai","flow","#7a5a3a","notes"],
+["AI Tool Builder","40,000+","people played the Man Utd manager game I built.","#ai","code","#2e4a3a","mug"]];
+const W=112,H=56,NS='http://www.w3.org/2000/svg';
 const P=(x,y,z=0)=>[(x-y)*W/2,(x+y)*H/2-z];
-const pts=a=>a.map(p=>p.join(',')).join(' ');
-const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
-const box=(g,x,y,w,d,z0,z1,c)=>{el('polygon',{points:pts([P(x,y+d,z1),P(x+w,y+d,z1),P(x+w,y+d,z0),P(x,y+d,z0)]),class:c+'-l'},g);el('polygon',{points:pts([P(x+w,y,z1),P(x+w,y+d,z1),P(x+w,y+d,z0),P(x+w,y,z0)]),class:c+'-r'},g);el('polygon',{points:pts([P(x,y,z1),P(x+w,y,z1),P(x+w,y+d,z1),P(x,y+d,z1)]),class:c+'-t'},g)};
-// floor
-const fx0=-.5,fy0=-.6,fx1=6.6,fy1=4.7;const fl=el('g',{});
-el('polygon',{points:pts([P(fx0,fy1,0),P(fx1,fy1,0),P(fx1,fy1,-16),P(fx0,fy1,-16)]),class:'iso-slab-l'},fl);
-el('polygon',{points:pts([P(fx1,fy0,0),P(fx1,fy1,0),P(fx1,fy1,-16),P(fx1,fy0,-16)]),class:'iso-slab-r'},fl);
-el('polygon',{points:pts([P(fx0,fy0),P(fx1,fy0),P(fx1,fy1),P(fx0,fy1)]),class:'iso-slab-t'},fl);
-for(let i=Math.ceil(fx0);i<=fx1;i++)el('line',{x1:P(i,fy0)[0],y1:P(i,fy0)[1],x2:P(i,fy1)[0],y2:P(i,fy1)[1],class:'iso-grid'},fl);
-for(let j=Math.ceil(fy0);j<=fy1;j++)el('line',{x1:P(fx0,j)[0],y1:P(fx0,j)[1],x2:P(fx1,j)[0],y2:P(fx1,j)[1],class:'iso-grid'},fl);
-const desks=[];
-const pos=R.map((r,i)=>[ (i%4)*1.65, Math.floor(i/4)*2.6 ]);
+const pts=a=>a.map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' ');
+const el=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+const shade=(hex,f)=>{const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const m=v=>Math.max(0,Math.min(255,Math.round(f<0?v*(1+f):v+(255-v)*f)));return'#'+[m(r),m(g),m(b)].map(v=>v.toString(16).padStart(2,'0')).join('')};
+function box(g,x,y,z,w,d,h,c,cls){const z1=z+h;
+ el('polygon',{points:pts([P(x,y+d,z1),P(x+w,y+d,z1),P(x+w,y+d,z),P(x,y+d,z)]),fill:shade(c,-.18),class:cls?cls+'-l':''},g);
+ el('polygon',{points:pts([P(x+w,y,z1),P(x+w,y+d,z1),P(x+w,y+d,z),P(x+w,y,z)]),fill:shade(c,-.32),class:cls?cls+'-r':''},g);
+ el('polygon',{points:pts([P(x,y,z1),P(x+w,y,z1),P(x+w,y+d,z1),P(x,y+d,z1)]),fill:c,class:cls?cls+'-t':''},g)}
+// plane mappings: XZ face at y=yf (faces viewer-left), YZ face at x=xf, floor
+const mXZ=(x,yf,z,w,h,uw,vh)=>{const o=P(x,yf,z);return `matrix(${W/2*w/uw},${H/2*w/uw},0,${h/vh},${o[0]},${o[1]})`};
+const mYZ=(xf,y,z,d,h,uw,vh)=>{const o=P(xf,y+d,z);return `matrix(${W/2*d/uw},${-H/2*d/uw},0,${h/vh},${o[0]},${o[1]})`};
+const mFloor=(x,y)=>{const o=P(x,y,0);return `matrix(${W/2},${H/2},${-W/2},${H/2},${o[0]},${o[1]})`};
+const root=el('g',{},svg),top=el('g',{},svg);
+const defs=el('defs',{},svg);
+const rg=el('radialGradient',{id:'spot'},defs);el('stop',{offset:'0','stop-color':'#c8ff00','stop-opacity':'.55'},rg);el('stop',{offset:'1','stop-color':'#c8ff00','stop-opacity':'0'},rg);
+const sk=el('linearGradient',{id:'sky',x1:0,y1:0,x2:0,y2:1},defs);el('stop',{offset:0,'stop-color':'#bfe3f2'},sk);el('stop',{offset:1,'stop-color':'#f6e9c9'},sk);
+// room
+const fx0=-.7,fy0=-.9,fx1=7.1,fy1=5.6,WH=150;
+const room=el('g',{},root);
+box(room,fx0,fy0,-18,fx1-fx0,fy1-fy0,18,'#e8d6b4');
+const fl=el('g',{transform:mFloor(0,0)},room);
+for(let i=Math.ceil(fx0);i<fx1;i++)for(let j=Math.ceil(fy0);j<fy1;j++)if((i+j)%2)el('rect',{x:i,y:j,width:Math.min(1,fx1-i),height:Math.min(1,fy1-j),fill:'#dfcaa4',opacity:.55},fl);
+el('rect',{x:fx0,y:fy0,width:fx1-fx0,height:fy1-fy0,fill:'none',stroke:'#cdb48a','stroke-width':.02},fl);
+// back wall (y=fy0) and left wall (x=fx0)
+el('polygon',{points:pts([P(fx0,fy0,0),P(fx1,fy0,0),P(fx1,fy0,WH),P(fx0,fy0,WH)]),fill:'#f4ead7'},room);
+el('polygon',{points:pts([P(fx0,fy0,0),P(fx0,fy1,0),P(fx0,fy1,WH),P(fx0,fy0,WH)]),fill:'#e7d9bd'},room);
+el('polygon',{points:pts([P(fx0,fy0,WH),P(fx1,fy0,WH),P(fx1,fy0-.12,WH),P(fx0-.12,fy0-.12,WH),P(fx0-.12,fy1,WH),P(fx0,fy1,WH)]),fill:'#cdb48a'},room);
+el('polygon',{points:pts([P(fx0,fy0,0),P(fx1,fy0,0),P(fx1,fy0,10),P(fx0,fy0,10)]),fill:'#d9c49c'},room);
+el('polygon',{points:pts([P(fx0,fy0,0),P(fx0,fy1,0),P(fx0,fy1,10),P(fx0,fy0,10)]),fill:'#cbb48b'},room);
+// windows on back wall
+[1.0,3.6].forEach(wx=>{const g=el('g',{transform:mXZ(wx,fy0,WH-28,2,92,100,100)},room);
+ el('rect',{x:0,y:0,width:100,height:100,fill:'#fbf5e8'},g);el('rect',{x:5,y:5,width:90,height:90,fill:'url(#sky)'},g);
+ el('circle',{cx:72,cy:30,r:9,fill:'#fff6d6',opacity:.9},g);el('path',{d:'M5 80 Q25 62 45 74 T95 66 V95 H5Z',fill:'#9cc9a0',opacity:.7},g);
+ el('rect',{x:48,y:5,width:4,height:90,fill:'#fbf5e8'},g);el('rect',{x:5,y:48,width:90,height:4,fill:'#fbf5e8'},g)});
+// poster + clock on left wall
+{const g=el('g',{transform:mYZ(fx0,.6,WH-30,1.4,70,100,100)},room);el('rect',{x:0,y:0,width:100,height:100,rx:4,fill:'#211c17'},g);
+ el('text',{x:50,y:58,'text-anchor':'middle',fill:'#c8ff00','font-size':40,'font-family':'Newzine SemiBold, sans-serif'},g).textContent='SK';
+ el('rect',{x:20,y:72,width:60,height:5,rx:2,fill:'#f4ead7',opacity:.6},g)}
+{const g=el('g',{transform:mYZ(fx0,3.0,WH-34,.7,46,100,100)},room);el('circle',{cx:50,cy:50,r:46,fill:'#fffaf0',stroke:'#211c17','stroke-width':7},g);el('path',{d:'M50 50 V22 M50 50 H72',stroke:'#211c17','stroke-width':7,'stroke-linecap':'round'},g)}
+// shelf on left wall
+box(room,fx0,4.1,70,.3,1.2,5,'#b08a5a');box(room,fx0+.05,4.2,75,.2,.18,22,'#d9765f');box(room,fx0+.05,4.42,75,.2,.16,18,'#3d5a80');box(room,fx0+.05,4.62,75,.2,.2,25,'#c08a2e');
+function plant(g,x,y,s=1){box(g,x-.15*s,y-.15*s,0,.3*s,.3*s,24*s,'#c86b4a');const c=P(x,y,24*s);
+ [[-14,-18,'#4f8a5b'],[12,-22,'#5f9b63'],[0,-34,'#6aa86b'],[-6,-26,'#3f7a4f'],[9,-10,'#4f8a5b']].forEach(([dx,dy,f])=>el('ellipse',{cx:c[0]+dx*s,cy:c[1]+dy*s,rx:11*s,ry:16*s,fill:f,transform:`rotate(${dx*1.6} ${c[0]+dx*s} ${c[1]+dy*s})`},g))}
+plant(room,fx0+.4,fy0+.4,1.6);plant(room,fx1-.45,fy0+.45,1.3);
+// screens
+const SC={
+cal:g=>{for(let r=0;r<4;r++)for(let c=0;c<6;c++)el('rect',{x:8+c*14.5,y:12+r*11,width:12,height:9,rx:1.5,fill:(r==2&&c==3)?'#c8ff00':'#2c3e50'},g)},
+kanban:g=>{[0,1,2].forEach(c=>{el('rect',{x:8+c*29,y:8,width:26,height:5,rx:2,fill:'#5aa9a0'},g);for(let k=0;k<3-c%2;k++)el('rect',{x:8+c*29,y:17+k*12,width:26,height:9,rx:2,fill:'#e8eef0',opacity:.85},g)})},
+bars:g=>{[14,22,18,30,38,48].forEach((h,i)=>el('rect',{x:12+i*13,y:52-h,width:9,height:h,rx:1.5,fill:i==5?'#c8ff00':'#f0a07e'},g));el('path',{d:'M14 40 L30 34 L44 36 L58 24 L72 18 L86 8',stroke:'#fff',fill:'none','stroke-width':2.5},g)},
+social:g=>{el('rect',{x:34,y:6,width:32,height:50,rx:5,fill:'#f4ecf7'},g);el('circle',{cx:50,cy:20,r:7,fill:'#b48ac6'},g);el('path',{d:'M43 36 a4 4 0 0 1 7 -2 a4 4 0 0 1 7 2 q0 5 -7 9 q-7 -4 -7 -9z',fill:'#e0567a'},g);el('rect',{x:40,y:48,width:20,height:3,rx:1.5,fill:'#b48ac6'},g)},
+script:g=>{el('rect',{x:20,y:5,width:60,height:52,rx:2,fill:'#fbf7ee'},g);for(let k=0;k<7;k++)el('rect',{x:k%3==0?28:36,y:11+k*6.5,width:k%3==0?22:36,height:2.6,rx:1,fill:'#8a7a66'},g);el('path',{d:'M66 40 l10 6 l-10 6z',fill:'#c08a2e'},g)},
+team:g=>{for(let r=0;r<2;r++)for(let c=0;c<4;c++){const cx=20+c*20,cy=20+r*22;el('circle',{cx,cy,r:7,fill:['#f0a07e','#9cc9a0','#b48ac6','#f2cf6b'][(r+c)%4]},g);el('rect',{x:cx-8,y:cy+8,width:16,height:5,rx:2.5,fill:'#9aa6b5'},g)}},
+flow:g=>{[[10,10],[58,10],[34,38]].forEach(([x,y],i)=>el('rect',{x,y,width:32,height:16,rx:4,fill:i==2?'#c8ff00':'#e9d9c3'},g));el('path',{d:'M42 18 H58 M26 26 V46 H34 M74 26 V46 H66',stroke:'#e9d9c3','stroke-width':2.5,fill:'none'},g)},
+code:g=>{const c=['#7fd1ae','#f2cf6b','#9ec5f2','#e7849a'];for(let k=0;k<7;k++)el('rect',{x:12+(k%3)*8,y:8+k*7,width:20+((k*37)%40),height:3.5,rx:1.7,fill:c[k%4]},g);el('text',{x:86,y:54,'text-anchor':'end',fill:'#c8ff00','font-size':14,'font-family':'monospace'},g).textContent='</>'}};
+function prop(g,kind,x,y,z){const c=P(x,y,z);
+ if(kind=='mug'){el('rect',{x:c[0]-5,y:c[1]-12,width:10,height:12,rx:2,fill:'#f4ead7'},g);el('ellipse',{cx:c[0],cy:c[1]-12,rx:5,ry:2,fill:'#6b4a2b'},g);el('path',{d:`M${c[0]+5} ${c[1]-9} q5 0 5 4 q0 4 -5 3`,stroke:'#f4ead7','stroke-width':2,fill:'none'},g)}
+ else if(kind=='plant'){plant(g,x,y,.45);}
+ else if(kind=='phone'){box(g,x-.08,y-.12,z,.16,.24,2,'#1f1f24')}
+ else if(kind=='papers'){box(g,x-.15,y-.12,z,.3,.22,3,'#fbf7ee');box(g,x-.12,y-.1,z+3,.28,.2,2,'#f0e3c8')}
+ else if(kind=='lamp'){box(g,x-.06,y-.06,z,.12,.12,3,'#211c17');el('path',{d:`M${c[0]} ${c[1]-3} L${c[0]+2} ${c[1]-26} L${c[0]+12} ${c[1]-30}`,stroke:'#211c17','stroke-width':2.5,fill:'none'},g);el('path',{d:`M${c[0]+6} ${c[1]-34} l14 0 l-4 9 l-8 0z`,fill:'#c08a2e'},g)}
+ else if(kind=='notes'){[['#f2cf6b',0],['#f0a07e',.12],['#9cc9a0',.24]].forEach(([f,o])=>box(g,x-.1+o*.4,y-.1+o*.3,z,.14,.14,1,f))}}
+const desks=[],pills=[];
+const pos=R.map((r,i)=>[.15+(i%4)*1.72,.35+Math.floor(i/4)*2.75]);
 const order=R.map((r,i)=>i).sort((a,b)=>(pos[a][0]+pos[a][1])-(pos[b][0]+pos[b][1]));
-order.forEach(i=>{const [x,y]=pos[i];const g=el('g',{class:'desk',tabindex:0,role:'button','aria-label':R[i][0]});
- // shadow
- el('ellipse',{cx:P(x+.5,y+1.05)[0],cy:P(x+.5,y+1.05)[1],rx:26,ry:11,class:'shadow'},g);
- box(g,x+.05,y+.05,.08,.08,0,20,'dk');box(g,x+.87,y+.05,.08,.08,0,20,'dk');box(g,x+.05,y+.42,.08,.08,0,20,'dk');box(g,x+.87,y+.42,.08,.08,0,20,'dk');
- box(g,x,y,1,.55,20,26,'dk');
- box(g,x+.18,y+.08,.64,.05,26,56,'mn');
- const s=[P(x+.24,y+.13,31),P(x+.76,y+.13,31),P(x+.76,y+.13,52),P(x+.24,y+.13,52)];el('polygon',{points:pts(s),class:'mn-s'},g);
- for(let k=0;k<3;k++){const z=47-k*5,a=P(x+.3,y+.13,z),b=P(x+.3+(k==1?.28:.4),y+.13,z);el('line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],class:'mn-line'},g)}
- // chair + figure
- box(g,x+.33,y+.78,.34,.3,0,16,'ch');
- const f=el('g',{class:'fig'},g);const c=P(x+.5,y+.93);
- el('rect',{x:c[0]-12,y:c[1]-50,width:24,height:34,rx:11,class:'fig-b'},f);
- el('circle',{cx:c[0]-9,cy:c[1]-58,r:3,class:'fig-e'},f);
- el('circle',{cx:c[0],cy:c[1]-60,r:10,class:'fig-h'},f);
- // pill
- const pl=el('g',{class:'pill'},g);const t=P(x+.5,y,84);const tw=R[i][0].length*6.4+20;
- el('rect',{x:t[0]-tw/2,y:t[1]-15,width:tw,height:26,rx:13},pl);
- el('text',{x:t[0],y:t[1]+2.5,'text-anchor':'middle'},pl).textContent=R[i][0];
- desks[i]=g;});
-const bb=svg.getBBox();svg.setAttribute('viewBox',[bb.x-8,bb.y-8,bb.width+16,bb.height+16].join(' '));
+order.forEach(i=>{const [x,y]=pos[i],r=R[i],shirt=r[5];const g=el('g',{class:'desk',tabindex:0,role:'button','aria-label':r[0]},root);
+ const sp=el('g',{transform:mFloor(x+.55,y+.65),class:'spot'},g);el('ellipse',{cx:0,cy:0,rx:1.05,ry:1.05,fill:'url(#spot)'},sp);
+ const sh=el('g',{transform:mFloor(x+.55,y+.6)},g);el('ellipse',{cx:0,cy:0,rx:.72,ry:.5,fill:'#8a6a3e',opacity:.18},sh);
+ [[.06,.06],[.98,.06],[.06,.5],[.98,.5]].forEach(([a,b])=>box(g,x+a,y+b,0,.07,.07,30,'#6b4a2b'));
+ box(g,x,y,30,1.1,.62,6,'#c99c62');
+ box(g,x+.5,y+.12,36,.1,.06,10,'#2a2a30');
+ box(g,x+.18,y+.08,46,.78,.07,40,'#26262c');
+ const sg=el('g',{transform:mXZ(x+.21,y+.15,83,.72,34,100,60),class:'scr'},g);el('rect',{x:0,y:0,width:100,height:60,rx:2,fill:'#14202b'},sg);SC[r[4]](sg);
+ box(g,x+.3,y+.34,36,.5,.12,2,'#3a3a42');
+ prop(g,r[6],x+.95,y+.42,36);
+ // chair + you
+ box(g,x+.36,y+.86,0,.06,.06,16,'#2a2a30');
+ box(g,x+.24,y+.72,16,.46,.4,6,'#3b3b44');
+ const f=el('g',{class:'fig'},g);const c=P(x+.47,y+.92,22);
+ const ka=P(x+.42,y+.42,37),kb=P(x+.72,y+.42,37);
+ const shL=[c[0]-13,c[1]-30],shR=[c[0]+13,c[1]-30];
+ el('path',{d:`M${shL[0]} ${shL[1]} Q${shL[0]-6} ${shL[1]+16} ${(shL[0]+ka[0])/2} ${(shL[1]+ka[1])/2+6} L${ka[0]} ${ka[1]}`,stroke:shirt,'stroke-width':7,'stroke-linecap':'round',fill:'none',class:'arm'},f);
+ el('path',{d:`M${shR[0]} ${shR[1]} Q${shR[0]+8} ${shR[1]+12} ${(shR[0]+kb[0])/2} ${(shR[1]+kb[1])/2+6} L${kb[0]} ${kb[1]}`,stroke:shade(shirt,-.15),'stroke-width':7,'stroke-linecap':'round',fill:'none',class:'arm'},f);
+ el('circle',{cx:ka[0],cy:ka[1],r:3.6,fill:'#c98b5e'},f);el('circle',{cx:kb[0],cy:kb[1],r:3.6,fill:'#b97c52'},f);
+ el('path',{d:`M${c[0]-15} ${c[1]} L${c[0]-15} ${c[1]-24} Q${c[0]-15} ${c[1]-34} ${c[0]-4} ${c[1]-35} L${c[0]+4} ${c[1]-35} Q${c[0]+15} ${c[1]-34} ${c[0]+15} ${c[1]-24} L${c[0]+15} ${c[1]}Z`,fill:shirt,class:'shirt'},f);
+ el('path',{d:`M${c[0]+2} ${c[1]-35} Q${c[0]+15} ${c[1]-34} ${c[0]+15} ${c[1]-24} L${c[0]+15} ${c[1]} L${c[0]+2} ${c[1]}Z`,fill:'#000',opacity:.14},f);
+ el('rect',{x:c[0]-4,y:c[1]-41,width:8,height:8,rx:3,fill:'#b97c52'},f);
+ el('ellipse',{cx:c[0]-10,cy:c[1]-49,rx:3,ry:4,fill:'#c98b5e'},f);el('ellipse',{cx:c[0]+10,cy:c[1]-49,rx:3,ry:4,fill:'#b97c52'},f);
+ el('circle',{cx:c[0],cy:c[1]-50,r:10.5,fill:'#1f1712'},f);el('path',{d:`M${c[0]-10} ${c[1]-54} Q${c[0]} ${c[1]-66} ${c[0]+10} ${c[1]-54}`,fill:'#2b2019'},f);
+ box(g,x+.26,y+1.08,16,.42,.06,26,'#33333b');
+ const pg=el('g',{class:'pill'},top);const t=P(x+.55,y,128);const tw=r[0].length*6.4+22;
+ el('rect',{x:t[0]-tw/2,y:t[1]-14,width:tw,height:26,rx:13},pg);el('text',{x:t[0],y:t[1]+3.5,'text-anchor':'middle'},pg).textContent=r[0];
+ el('path',{d:`M${t[0]-5} ${t[1]+12} L${t[0]} ${t[1]+18} L${t[0]+5} ${t[1]+12}Z`,class:'pill-tip'},pg);
+ pg.addEventListener('click',()=>{stop();sel(i)});
+ desks[i]=g;pills[i]=pg;});
+const bb=svg.getBBox();svg.setAttribute('viewBox',[bb.x-6,bb.y-6,bb.width+12,bb.height+12].join(' '));
 const dash=document.getElementById('deskDashes');R.forEach(()=>dash.appendChild(document.createElement('i')));
 const $=id=>document.getElementById(id);let cur=0,timer=null;
-function sel(i){cur=(i+R.length)%R.length;const r=R[cur];desks.forEach((d,k)=>{d.classList.toggle('on',k===cur);d.setAttribute('aria-pressed',k===cur)});
+function sel(i){cur=(i+R.length)%R.length;const r=R[cur];desks.forEach((d,k)=>{d.classList.toggle('on',k===cur);d.setAttribute('aria-pressed',k===cur)});pills.forEach((p,k)=>p.classList.toggle('on',k===cur));
  [...dash.children].forEach((d,k)=>d.classList.toggle('on',k<=cur));
- $('deskKicker').textContent='Desk '+(cur+1)+' of '+R.length;$('deskRole').textContent=r[0];$('deskMetric').textContent=r[1];$('deskLine').textContent=r[2];$('deskSub').textContent=r[3];$('deskLink').href=r[4];}
+ $('deskKicker').textContent='Desk '+(cur+1)+' of '+R.length;$('deskRole').textContent=r[0];$('deskMetric').textContent=r[1];$('deskLine').textContent=r[2];$('deskLink').href=r[3];}
 const stop=()=>{clearInterval(timer);timer=null};
 desks.forEach((d,k)=>{d.addEventListener('click',()=>{stop();sel(k)});d.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stop();sel(k)}});d.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches){stop();sel(k)}})});
 $('deskPrev').onclick=()=>{stop();sel(cur-1)};$('deskNext').onclick=()=>{stop();sel(cur+1)};
