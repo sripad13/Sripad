@@ -340,11 +340,20 @@ main{display:block}
 @media(max-width:600px){.hero-name{white-space:normal;font-size:23vw;line-height:.84;margin-bottom:22px}.hero{padding-top:20px}}
 
 /* contact form */
-.contact-form{display:flex;flex-direction:column;gap:16px;margin-top:6px}
-.contact-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--muted);font-weight:600}
-.contact-form input,.contact-form textarea{font:inherit;font-size:15px;color:var(--head);background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 16px;width:100%}
-.contact-form input:focus,.contact-form textarea:focus{outline:none;border-color:var(--accent)}
-.contact-form textarea{min-height:150px;resize:vertical}
+.contact-form{display:flex;flex-direction:column;gap:30px;margin-top:10px}
+.cf-line{position:relative;display:block}
+.cf-line input,.cf-line textarea,.cf-line select{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid #d1d5db;border-radius:0;padding:.3rem 0;color:var(--head);font:inherit;font-size:16px;transition:border-color .2s}
+.cf-line textarea{resize:vertical;min-height:120px;padding-top:.4rem}
+.cf-line input:focus,.cf-line textarea:focus,.cf-line select:focus{outline:none;border-bottom:2px solid #1d4ed8}
+.cf-line select{cursor:pointer;padding-right:1.5rem}
+.cf-line select option{background:var(--card);color:var(--head)}
+.cf-line label{position:absolute;left:0;top:.3rem;color:var(--muted);font-size:16px;cursor:text;pointer-events:none;transition:all .2s}
+.cf-line textarea+label{top:.4rem}
+.cf-line input:focus+label,.cf-line input:not(:placeholder-shown)+label,.cf-line textarea:focus+label,.cf-line textarea:not(:placeholder-shown)+label{top:-1.1rem;font-size:12px;color:#1d4ed8}
+.cf-static{display:block;color:var(--muted);font-size:13px;font-weight:600;margin:0 0 10px}
+.cf-phone{display:flex;gap:20px}
+.cf-phone .cf-code{flex:0 0 40%}
+.cf-phone>.cf-line:last-child{flex:1}
 .contact-form .hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .contact-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start;margin-top:10px;padding:26px 0 0}
 .contact-actions .status{margin:0;font-size:14px;color:var(--muted)}
@@ -991,10 +1000,17 @@ main{display:block}
     <h2>Let’s work <span class="lime-highlight">together</span>.</h2>
     <form class="contact-form" id="contact-form" novalidate>
       <label class="hp" aria-hidden="true">Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-      <label>Name<input name="entry.581627351" required maxlength="200" autocomplete="name"></label>
-      <label>Email<input type="email" name="entry.1393482793" required maxlength="200" autocomplete="email"></label>
-      <label>Company name<input name="entry.1542931193" maxlength="200" autocomplete="organization"></label>
-      <label>Message<textarea name="entry.1928615175" required maxlength="3000" rows="6"></textarea></label>
+      <div class="cf-line"><input id="cf-name" name="entry.581627351" type="text" required maxlength="200" placeholder=" " autocomplete="name"></input><label for="cf-name">Name</label></div>
+      <div class="cf-line"><input id="cf-email" name="entry.1393482793" type="email" required maxlength="200" placeholder=" " autocomplete="email"></input><label for="cf-email">Email</label></div>
+      <div class="cf-line"><input id="cf-company" name="entry.1542931193" type="text" maxlength="200" placeholder=" " autocomplete="organization"></input><label for="cf-company">Company name</label></div>
+      <div class="cf-phone-wrap">
+        <span class="cf-static">WhatsApp numbers</span>
+        <div class="cf-phone">
+          <div class="cf-line cf-code"><select name="code" aria-label="Country code"><option value="+91" selected>+91 India</option><option value="+1">+1 US / Canada</option><option value="+44">+44 United Kingdom</option><option value="+61">+61 Australia</option><option value="+971">+971 UAE</option><option value="+65">+65 Singapore</option><option value="+49">+49 Germany</option><option value="+33">+33 France</option><option value="+81">+81 Japan</option><option value="+86">+86 China</option><option value="+966">+966 Saudi Arabia</option><option value="+974">+974 Qatar</option></select></div>
+          <div class="cf-line"><input id="cf-whatsapp" name="whatsapp" type="tel" inputmode="tel" maxlength="20" pattern="[0-9 ()-]{{6,20}}" placeholder=" " autocomplete="tel-national"></input><label for="cf-whatsapp">Number</label></div>
+        </div>
+      </div>
+      <div class="cf-line"><textarea id="cf-message" name="entry.1928615175" required maxlength="3000" rows="5" placeholder=" "></textarea><label for="cf-message">Message</label></div>
       <div class="contact-actions">
         <div class="btn-container">
           <div class="btn-drawer transition-top">I’ll reply</div>
@@ -1473,23 +1489,29 @@ fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(f
  // Sends to the same response sheet as the old Google Form (see scripts/contact-form.gs). Set SCRIPT_URL once the Apps Script is deployed.
  const SCRIPT_URL='';
  const ENDPOINT='https://docs.google.com/forms/d/e/1FAIpQLScHgh8Q-Ls5zfvz0ktgKg1WLhbBu7xBwRSvC0_1UCD_PNFoLg/formResponse';
+ // Google Form entry ID for the WhatsApp number. Add the question in the form first, then set this.
+ const PHONE_ENTRY='';
  const KEYS={'entry.581627351':'name','entry.1393482793':'email','entry.1542931193':'company','entry.1928615175':'message'};
  const form=document.getElementById('contact-form'), status=form.querySelector('.status'), send=form.querySelector('.send-btn');
  form.addEventListener('submit', async (e)=>{
   e.preventDefault();
   if(!form.reportValidity()) return;
   const data=new FormData(form);
-  if(data.get('website')) return; // honeypot: bots fill hidden fields
+  if(data.get('website')) return;
+  const phone=data.get('whatsapp')?`${data.get('code')} ${data.get('whatsapp')}`:'';
+ // honeypot: bots fill hidden fields
   send.disabled=true; status.textContent='Sending…';
   try{
    if(SCRIPT_URL){
     const body={};
     for(const [k,field] of Object.entries(KEYS)) body[field]=data.get(k)||'';
+    body.whatsapp=phone;
     const res=await fetch(SCRIPT_URL,{method:'POST',body:JSON.stringify(body)});
     const out=await res.json();
     if(!out.ok) throw new Error(out.error||'failed');
    }else{
-    data.delete('website');
+    data.delete('website'); data.delete('code'); data.delete('whatsapp');
+    if(PHONE_ENTRY&&phone) data.set(PHONE_ENTRY,phone);
     await fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});
    }
    form.reset();
