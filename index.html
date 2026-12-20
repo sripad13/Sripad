@@ -341,12 +341,13 @@ main{display:block}
 
 /* contact form */
 .contact-form{display:flex;flex-direction:column;gap:30px;margin-top:10px}
-.cf-line{position:relative;display:flex;flex-direction:column-reverse}
-.cf-line input,.cf-line textarea{display:block;width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--card2);color:var(--text);border-radius:10px;padding:9px 12px;font:inherit;font-size:14px;transition:border-color .2s}
-.cf-line input::placeholder,.cf-line textarea::placeholder{color:var(--muted)}
-.cf-line textarea{resize:vertical;min-height:120px}
-.cf-line input:focus,.cf-line textarea:focus{outline:none;border-color:var(--accent)}
-.cf-line label{display:block;margin:0 0 10px;color:var(--muted);font-size:13px;font-weight:600;cursor:text}
+.cf-line{position:relative;font-family:var(--body),sans-serif;margin:0}
+.cf-line input,.cf-line textarea{display:block;width:100%;box-sizing:border-box;font-size:100%;padding:.8em;outline:none;border:2px solid var(--line);background-color:transparent;border-radius:20px;color:var(--text);font-family:inherit}
+.cf-line textarea{border-radius:20px;resize:vertical;min-height:140px}
+.cf-line input:focus,.cf-line textarea:focus{border-color:var(--accent)}
+.cf-line label{position:absolute;left:0;top:0;padding:.8em;margin-left:.5em;pointer-events:none;transition:all .3s ease;color:var(--muted);font-size:100%}
+.cf-line textarea~label{top:0}
+.cf-line :is(input:focus,input:not(:placeholder-shown),textarea:focus,textarea:not(:placeholder-shown))~label{transform:translateY(-50%) scale(.9);margin:0;margin-left:1.3em;padding:.4em;background-color:var(--bg);color:var(--accent)}
 .cf-static{display:block;color:var(--muted);font-size:13px;font-weight:600;margin:0 0 10px}
 
 
