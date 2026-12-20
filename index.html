@@ -342,18 +342,27 @@ main{display:block}
 /* contact form */
 .contact-form{display:flex;flex-direction:column;gap:30px;margin-top:10px}
 .cf-line{position:relative;display:block}
-.cf-line input,.cf-line textarea,.cf-line select{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid #d1d5db;border-radius:0;padding:.3rem 0;color:var(--head);font:inherit;font-size:16px;transition:border-color .2s}
+.cf-line input,.cf-line textarea;width:100%;background:transparent;border:0;border-bottom:1px solid #d1d5db;border-radius:0;padding:.3rem 0;color:var(--head);font:inherit;font-size:16px;transition:border-color .2s}
 .cf-line textarea{resize:vertical;min-height:120px;padding-top:.4rem}
-.cf-line input:focus,.cf-line textarea:focus,.cf-line select:focus{outline:none;border-bottom:2px solid var(--accent)}
-.cf-line select{cursor:pointer;padding-right:1.5rem}
-.cf-line select option{background:var(--card);color:var(--head)}
+.cf-line input:focus,.cf-line textarea:focus{outline:none;border-bottom:2px solid var(--accent)}
+
+
 .cf-line label{position:absolute;left:0;top:.3rem;color:var(--muted);font-size:16px;cursor:text;pointer-events:none;transition:all .2s}
 .cf-line textarea+label{top:.4rem}
 .cf-line input:focus+label,.cf-line input:not(:placeholder-shown)+label,.cf-line textarea:focus+label,.cf-line textarea:not(:placeholder-shown)+label{top:-1.1rem;font-size:12px;color:var(--accent)}
 .cf-static{display:block;color:var(--muted);font-size:13px;font-weight:600;margin:0 0 10px}
-.cf-phone{display:flex;gap:20px}
-.cf-phone .cf-code{flex:0 0 40%}
-.cf-phone>.cf-line:last-child{flex:1}
+
+
+
+.cf-phone{display:flex;align-items:stretch}
+.cf-code-box{position:relative;display:flex;align-items:center;flex:0 0 92px;border:1px solid var(--line);background:var(--card2);border-radius:10px 0 0 10px;padding:0 20px 0 9px;transition:border-color .2s}
+.cf-code-box:focus-within{border-color:var(--accent)}
+.cf-code-box select{appearance:none;-webkit-appearance:none;background:transparent;border:0;outline:none;color:var(--text);font:inherit;font-size:12px;width:100%;padding:9px 0;cursor:pointer}
+.cf-code-box select option{background:var(--card);color:var(--text)}
+.cf-chev{position:absolute;right:6px;width:12px;height:12px;color:var(--muted);pointer-events:none}
+.cf-phone input{flex:1;min-width:0;border:1px solid var(--line);border-left:0;background:var(--card2);color:var(--text);border-radius:0 10px 10px 0;padding:9px 12px;font:inherit;font-size:14px;transition:border-color .2s}
+.cf-phone input:focus{outline:none;border-color:var(--accent)}
+.cf-phone input::placeholder{color:var(--muted)}
 .contact-form .hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .contact-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start;margin-top:10px;padding:26px 0 0}
 .contact-actions .status{margin:0;font-size:14px;color:var(--muted)}
@@ -1006,8 +1015,11 @@ main{display:block}
       <div class="cf-phone-wrap">
         <span class="cf-static">WhatsApp numbers</span>
         <div class="cf-phone">
-          <div class="cf-line cf-code"><select name="code" aria-label="Country code"><option value="+91" selected>+91 India</option><option value="+1">+1 US / Canada</option><option value="+44">+44 United Kingdom</option><option value="+61">+61 Australia</option><option value="+971">+971 UAE</option><option value="+65">+65 Singapore</option><option value="+49">+49 Germany</option><option value="+33">+33 France</option><option value="+81">+81 Japan</option><option value="+86">+86 China</option><option value="+966">+966 Saudi Arabia</option><option value="+974">+974 Qatar</option></select></div>
-          <div class="cf-line"><input id="cf-whatsapp" name="whatsapp" type="tel" inputmode="tel" maxlength="20" pattern="[0-9 \(\)\-]{6,20}" placeholder=" " autocomplete="tel-national"></input><label for="cf-whatsapp">Number</label></div>
+          <div class="cf-code-box">
+            <select name="code" id="cf-country" aria-label="Country code"><option value="+1" data-countrycode="US">🇺🇸 +1</option><option value="+44" data-countrycode="GB">🇬🇧 +44</option><option value="+1" data-countrycode="CA">🇨🇦 +1</option><option value="+61" data-countrycode="AU">🇦🇺 +61</option><option value="+91" data-countrycode="IN" selected>🇮🇳 +91</option><option value="+49" data-countrycode="DE">🇩🇪 +49</option><option value="+33" data-countrycode="FR">🇫🇷 +33</option><option value="+81" data-countrycode="JP">🇯🇵 +81</option><option value="+55" data-countrycode="BR">🇧🇷 +55</option><option value="+27" data-countrycode="ZA">🇿🇦 +27</option><option value="+86" data-countrycode="CN">🇨🇳 +86</option><option value="+52" data-countrycode="MX">🇲🇽 +52</option><option value="+39" data-countrycode="IT">🇮🇹 +39</option><option value="+34" data-countrycode="ES">🇪🇸 +34</option><option value="+82" data-countrycode="KR">🇰🇷 +82</option><option value="+7" data-countrycode="RU">🇷🇺 +7</option><option value="+54" data-countrycode="AR">🇦🇷 +54</option><option value="+966" data-countrycode="SA">🇸🇦 +966</option><option value="+234" data-countrycode="NG">🇳🇬 +234</option><option value="+46" data-countrycode="SE">🇸🇪 +46</option></select>
+            <svg class="cf-chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M19 9l-7 7-7-7" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path></svg>
+          </div>
+          <input id="cf-whatsapp" name="whatsapp" type="tel" inputmode="numeric" pattern="[0-9]{6,15}" maxlength="15" placeholder="Phone number" autocomplete="tel-national">
         </div>
       </div>
       <div class="cf-line"><textarea id="cf-message" name="entry.1928615175" required maxlength="3000" rows="5" placeholder=" "></textarea><label for="cf-message">Message</label></div>
@@ -1492,6 +1504,7 @@ fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(f
  // Google Form entry ID for the WhatsApp number. Add the question in the form first, then set this.
  const PHONE_ENTRY='';
  const KEYS={'entry.581627351':'name','entry.1393482793':'email','entry.1542931193':'company','entry.1928615175':'message'};
+ const numInput=document.getElementById('cf-whatsapp'); numInput.addEventListener('input',()=>{numInput.value=numInput.value.replace(/\D/g,'')});
  const form=document.getElementById('contact-form'), status=form.querySelector('.status'), send=form.querySelector('.send-btn');
  form.addEventListener('submit', async (e)=>{
   e.preventDefault();
