@@ -1,0 +1,1791 @@
+# Sripad Kilikar: full site text
+
+> Every page of work.falsewinger.com as plain Markdown. Short index: https://work.falsewinger.com/llms.txt
+
+---
+
+Source: https://work.falsewinger.com/
+
+## Sripad Kilikar
+
+Your next
+
+ Launch Strategist Content Strategist Growth Manager Social Media Strategist Scriptwriter Content Lead AI Product Manager AI Tool Builder Launch Strategist
+
+### Making stories work.
+
+Content strategy · Scripts · Launches · 13 years in sports media
+
+### Building what’s next.
+
+AI tools · Browser games · Dashboards · Built with Claude and ChatGPT
+
+Content and social strategist with 13 years in sports media, tech, lifestyle and iGaming. I grow audiences, run launches and build AI tools of my own.
+
+ 3B+ Social media impressions across accounts
+
+ 5M+ Social media followers grown
+
+ 96M+ Views on World Cup 2026 coverage
+
+ 25,000+ Articles authored and edited
+
+ Sportskeeda Dream11 FanCode ZEE Unite8Sports mktgstack PFSN WSN Read Network The Sportzine The Goat Agency Nitwik Media Rocket Sports Network ESPN Dugout Football Whispers 90Min Football Manager
+
+### Strategy meets execution.
+
+Tap the screen, PS5, desk light, clock, bed or me.
+
+#### Launch Strategist
+
+ 104 
+
+ More details
+
+ Certified Google Analytics · Google Data Analytics · HubSpot Content Marketing · SEMrush SEO Fundamentals
+
+ Languages English · Hindi · Malayalam · Tamil · Konkani
+
+### Work with a measurable impact.
+
+ 96M+ Views on the tournament coverage
+
+#### Every match of a 48-team World Cup, from plan to publish.
+
+ Read Case Study 
+
+4.5M+
+
+Followers grown
+
+#### Growing Sportskeeda’s social audience
+
+ Read Case Study 
+
+750,000+
+
+Followers on three accounts in about a year
+
+#### From one-person operation to a team of eight
+
+ Read Case Study 
+
++3,000%
+
+Organic traffic in three months
+
+#### Search-led growth for a tech start-up
+
+ Read Case Study 
+
+50,000+
+
+Followers in a year
+
+#### Building a publication on credibility
+
+ Read Case Study 
+
+100+
+
+SEO articles in 90 days
+
+#### A content engine for a lifestyle app
+
+ Read Case Study 
+
+25,000+
+
+Articles authored and edited
+
+#### A byline record you can check
+
+ Read Samples 
+
+### Curiosity, made useful.
+
+ 01 / 9
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+- 
+
+ Workspace 01
+
+#### News Desk
+
+The sports desk, in one workspace.
+
+ Find out more
+
+ Analytics 02
+
+#### All-in-One Client Management
+
+Every account and site, on one page.
+
+ Find out more
+
+ Automation 03
+
+#### Instym
+
+Automated Instagram messaging, run on Cloudflare.
+
+ Find out more
+
+ macOS app 04
+
+#### QWINTO
+
+Your Mac’s notch, put to work.
+
+ Find out more
+
+ 3 games 05
+
+#### Football Browser Games
+
+Save United, win with Chelsea, win Europe with Arsenal.
+
+ Find out more
+
+ Game 06
+
+#### F1 Manager Browser Game
+
+Build a team, then race the real 2027 grid.
+
+ Find out more
+
+ Game 07
+
+#### IPL Mock Auction Draft
+
+Bid on all 282 players. Beat nine rivals.
+
+ Find out more
+
+ Dashboard 08
+
+#### FPL Helper
+
+Your FPL team, live and planned ahead.
+
+ Find out more
+
+ Daily game 09
+
+#### VAR Room
+
+Five incidents. Thirty seconds each. You make the call.
+
+ Find out more
+
+### Let’s work together.
+
+### Bylines & publications.
+
+ and more
+
+### Frequently asked questions
+
+### What kind of brands do you work with?
+
+I work with sports media, tech start-ups, lifestyle brands and iGaming (online betting and gaming) companies. That includes Sportskeeda, Dream11, FanCode, PFSN and the Read Network. The strategy changes with the audience, whether they care about Premier League transfers, salon bookings or price-comparison tools.
+
+### What does “built with AI” mean?
+
+“Built with AI” means that I write the brief, and Claude and ChatGPT help me turn it into working apps, dashboards and workflows. I have no coding background, so I rely on clear instructions and fast iteration. QWINTO, a Mac notch app, All-in-One Client Management and News Desk were all made this way.
+
+### Are you available for freelance work?
+
+Yes. I’m open to both freelance projects and full-time roles. I work remotely from India and am comfortable across time zones. Email sripad@falsewinger.com or use the contact form on this page. A line or two about the project, the audience and the deadline is enough to start.
+
+### What’s your turnaround on content projects?
+
+It depends on the scope, but I move fast on live events and news. For the 2026 World Cup, I took content for all 104 matches from planning through design to publishing, every matchday. For bigger projects, send me the brief and we can agree a timeline before work starts.
+
+### Can you manage a writing team?
+
+Yes. At Sportskeeda, I led a freelance group of more than 30 writers and planned their topics. At ViralFooty, I hired and trained a team of eight in writing, graphics and publishing. I’m comfortable setting editorial standards, planning calendars and giving feedback to contributors.
+
+### Do you write video scripts and X or LinkedIn content?
+
+Yes. I’ve written long-form and short video scripts, along with X and LinkedIn content for personal brands. I also write funnel copy, email, app notifications and CRM messages, so one idea can run across every channel in the same voice.
+
+### Have you interviewed sports figures?
+
+Yes. At Sportskeeda, I interviewed Alan Shearer, Shay Given, Paul Dickov and John Barnes. I worked there from 2016 to 2018 as a content strategist, social media manager and journalist, covering major sports across the website, the app and social media.
+
+### Have you built AI products?
+
+Yes. They include News Desk, All-in-One Client Management, QWINTO (a Mac focus app), a set of football browser games and FPL Helper, all built with Claude and ChatGPT. FPL Helper has 1,000+ users, and the Man Utd game has been played by 40,000+ people.
+
+---
+
+Source: https://work.falsewinger.com/case-study/build-your-f1-team
+
+A free F1 team-builder game
+
+## Spend $225M. Race the real 2027 season.
+
+By Sripad Kilikar · Published 9 Dec 2026
+
+A free browser game where you spend a $225M budget on a power unit, chassis, aero package, pit crew and two real drivers, then race the 24-round 2027 season against the real grid.
+
+ JavaScript Web Audio MQTT live rooms Google Apps Script GitHub Pages
+
+ Open buildf1.thesportzine.com Back to portfolio
+
+ $225M Budget for the car and two drivers
+
+ 24 Rounds on real circuit layouts
+
+ 20 Achievements to unlock
+
+ Features
+
+### What it does
+
+A garage, a race plan, live races and a season that carries on after the title.
+
+#### Build the car
+
+A side-view car in your livery and number, with parts that glow as you pick them, telemetry dials, and a projection from 30 simulated seasons of your likely finish and title chance.
+
+#### Plan the race
+
+Before each race you pick the starting tyre, a one- or two-stop plan with the pit laps and compounds, and a driving mode: Push, Balanced or Save. Tyre life depends on the track, and the engineer can suggest the best plan.
+
+#### Team radio calls
+
+During the race the radio asks for calls: stick to the plan, undercut or overcut at the pit window, box or stay out under a safety car, and attack with Overtake Mode in the final laps. If you don’t answer, a default applies.
+
+#### Live races
+
+Races run on the real circuit layouts, with a timing tower showing gaps, tyres, Overtake Mode, pit stops and retirements, Straight Mode zones on the map, and the chequered flag and podium at the end.
+
+#### Summer break
+
+After round 13 you can spend unspent budget on aero, power unit, reliability or pit crew. Rival teams bid for your drivers, and you can sign replacements.
+
+#### Play with friends
+
+The daily challenge gives everyone one budget and rule with the same season luck, and you share an emoji grid of your rounds. You can send a link with your car and score, or race a friend live over the same live-room setup as the IPL game, in 6, 12 or 24 races.
+
+#### Predictions and real form
+
+Pick pole and the podium for each real 2027 Grand Prix, with odds from the simulator. Once real results are added, drivers who beat their expected finish gain pace and price, and the reverse.
+
+#### Career mode
+
+Carry on past the first season with prize-money budgets, ageing drivers, retirements and rookies.
+
+ Under the hood
+
+### How it’s built
+
+ Plain JavaScript No build step: GitHub Pages serves the folder as it is
+
+ Simulation engine Runs without a browser, so the same season gives the same result for both players in a head-to-head
+
+ Web Audio Engine, start lights, pit guns, overtakes, crashes and crowd are synthesised in the browser
+
+ Live rooms Two teams share one season over a public MQTT relay
+
+ Leaderboard A Google Sheet behind an Apps Script web app; emails are never sent back to the page
+
+ Tested Node tests check the leaderboard backend and that a bad race plan can’t crash a race
+
+Circuit outlines come from the MIT-licensed bacinger/f1-circuits project. Driver ratings and prices are the game’s own estimates.
+
+---
+
+Source: https://work.falsewinger.com/case-study/find-yogi
+
+Case study
+
+## Growing a tech start-up's organic traffic 3,000% in three months
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 18 Nov 2026
+
+FindYogi needed people to find it through search. I turned the company blog and articles on other sites into its main growth channel.
+
+ 3,000% Organic traffic growth
+
+ 3 Months to get there
+
+ 0 Followers when the tech social accounts started
+
+ Project details
+
+### The brief
+
+ Client FindYogi
+
+ My role Content & Growth Manager
+
+ When 2016
+
+ Sector Consumer tech
+
+FindYogi was a consumer-tech start-up that helped people compare products before buying. It needed organic traffic, fast. I built the content engine — blog, off-site articles, funnel copy and social — that turned search into the company's main acquisition channel.
+
+ What I did
+
+### Process
+
+ 1
+
+#### Grew the company blog through search
+
+Researched keywords, planned a content calendar and wrote SEO articles that brought organic visitors to the site.
+
+ 2
+
+#### Placed articles on other sites
+
+Wrote and pitched guest posts on external publications to build backlinks and brand awareness.
+
+ 3
+
+#### Wrote the funnel copy
+
+Created landing-page copy and product descriptions designed to move visitors toward a decision.
+
+ 4
+
+#### Revised by the numbers
+
+Tracked performance data and rewrote underperforming pages to improve rankings and click-through rates.
+
+ 5
+
+#### Launched the tech social accounts
+
+Set up and ran the brand's social media channels from scratch, starting from zero followers.
+
+ Outcomes
+
+### Results
+
+- Organic website traffic up 3,000% in three months.
+
+- Brand social accounts built from zero.
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/instym
+
+An Instagram DM automation platform · in progress
+
+## Instagram DMs, automated on Cloudflare.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 18 Nov 2026
+
+Instym is a private platform for automating Instagram DMs, designed to run entirely on Cloudflare. The first phase is in place: the dashboard, the API and the database design.
+
+ React TypeScript Vite Hono Cloudflare Workers Cloudflare D1
+
+ Back to portfolio
+
+ Phase 1 Foundation built
+
+ 10 Tables in the database design
+
+ 3 API routes so far
+
+ What’s built
+
+### The foundation
+
+The first phase sets up the pieces everything else will sit on.
+
+ Built 
+
+#### Workspace dashboard
+
+An overview screen for managing Instagram profiles, with sections for connected accounts, automation activity and recent workflow events.
+
+- Clear empty states while no account is connected
+
+ Built 
+
+#### API
+
+An API written with Hono for Cloudflare Workers, with the first routes for service health, accounts and automations.
+
+ Built 
+
+#### Database design
+
+A Cloudflare D1 schema covering the whole product, not just phase one.
+
+- Users, Instagram accounts, conversations and messages
+
+- Automations and their triggers
+
+- AI configurations and a knowledge base
+
+- Webhook events and automation logs
+
+ Not built yet 
+
+#### What comes next
+
+Instagram login, webhook verification, sending and receiving messages, and production sign-in are not implemented yet. Connecting an Instagram account is planned for phase 2.
+
+ Where it stands
+
+Instym is a foundation, not a working product. It can’t connect to Instagram or send a message yet. This page describes what exists in the code today.
+
+ Under the hood
+
+### How it’s built
+
+ React + TypeScript The dashboard, built with Vite
+
+ Hono A small web framework for the API
+
+ Cloudflare Workers Where the API is designed to run
+
+ Cloudflare D1 The database, with an initial migration
+
+ Free-tier first Set up with usage and cost in mind
+
+ Private workspace A private platform, not a public service
+
+The database design already covers conversations, automations, AI settings and logs, ahead of the features that will use them.
+
+---
+
+Source: https://work.falsewinger.com/case-study/ipl-mock-auction
+
+A mock auction game
+
+## Run the auction. Bid on all 282 players.
+
+By Sripad Kilikar · Published 8 Dec 2026
+
+Pick a franchise, then bid or pass on all 282 players in the official 39-set order while nine computer teams bid against you with their real purses and retained squads.
+
+ HTML CSS JavaScript MQTT rooms PWA
+
+ Open iplauction.thesportzine.com Back to portfolio
+
+ 282 Players in the official 39-set order
+
+ 2–10 Players in a private room
+
+ 9 Computer teams bidding against you
+
+ Features
+
+### What it does
+
+An auction hall on your phone, with friends, auto-bids and a scout.
+
+#### The auction hall
+
+Each player’s details play on a wide screen while the ten franchises sit at desks below with numbered paddles. A paddle goes up when a team bids, the highest bidder’s stays raised, teams that drop out lower theirs, and every lot ends with “Going once… Going twice… SOLD!” and a hammer stamp.
+
+#### Real purses and squads
+
+The computer teams bid with their real remaining purses, open slots, overseas slots and retained players. The 282 players come in the official order with ages from the BCCI register of 3 December 2026.
+
+#### Max-bid auto-bidding
+
+Star a player, set a maximum, and the game bids for you up to it, even while you fast-forward.
+
+#### Private rooms
+
+Two to ten players join from their own devices and each pick a franchise. The host’s page runs the auction. Players who drop off, such as on a locked phone, get their franchise back when they reconnect.
+
+#### Check with scout
+
+A floating button gives a scout report on any franchise: what it needed going in, what is still open, a plan for the purse, and targets with estimated price ranges.
+
+#### Grades with reasons
+
+Every team starts at 100 and loses points for specific problems: overpaying against value, unspent purse, role gaps, empty slots, no marquee signing. Each grade says why it isn’t full marks, and there’s a league table, top buys and best unsold players.
+
+#### Made for phones
+
+Instant mode is turn-based, so the clock waits for your call and you never miss a player on a phone. It installs as an app, works offline after the first visit, and pauses when you leave the tab.
+
+#### Share the result
+
+Finish with a shareable squad card, a native share sheet on mobile, and an export of the whole auction as CSV or JSON.
+
+ Under the hood
+
+### How it’s built
+
+ No build step Plain HTML, CSS and JavaScript with no dependencies
+
+ Live rooms over MQTT A free public relay over secure WebSockets with the client library bundled; room messages are not private
+
+ A page per screen Every screen has its own address, and a room address doubles as an invite link
+
+ Event tracking Google Analytics events for auction start, room create and join, and completion
+
+ Share preview A 1200×630 image for links on X, WhatsApp and others
+
+ Rules modelled Squads of 18 to 25, at most 8 overseas, and ₹30 L held back for each slot still needed to reach 18
+
+An auction-hall take on ipl.sportzclaus.com, with private rooms, auto-bidding, a scout report and a share card added.
+
+---
+
+Source: https://work.falsewinger.com/case-study/klixbait
+
+Privacy-first web analytics · early build
+
+## Web analytics without the cookies.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 18 Nov 2026
+
+Klixbait is web analytics built around privacy, with live visitor activity and click and scroll heatmaps as core features. It’s an early build: the browser tracker, the collection endpoint and a dashboard preview exist.
+
+ TypeScript React Cloudflare Workers Cloudflare Queues pnpm workspace
+
+ Back to portfolio
+
+ 0 Cookies in default mode
+
+ 92 Lines in the browser tracker
+
+ 5 Milestones on the roadmap
+
+ What’s built
+
+### The first three pieces
+
+The tracker, the collection endpoint and a preview of the dashboard are in the code today.
+
+ Built 
+
+#### Browser tracker
+
+A small tracker with no dependencies that records page views and custom events, and sends anything left over when the page closes.
+
+ How it works: Each visit gets a random ID that lasts only for the browser session, so a visitor can’t be followed from one visit to the next.
+
+ Built 
+
+#### Collection at the edge
+
+A Cloudflare Worker receives events, validates each one, checks where it came from and places it on a queue.
+
+ Preview 
+
+#### Dashboard preview
+
+A responsive dashboard with visitors, page views, live visitors, traffic over time, top pages and traffic sources.
+
+ How it works: The preview runs on sample data only. It isn’t wired to real events yet.
+
+ Planned 
+
+#### Heatmaps
+
+Click and scroll heatmaps are a core part of the plan. The design records where a click landed on the page, never what was typed or shown.
+
+ Privacy
+
+### The rules it’s built on
+
+These principles are written into the project and shape every part of it.
+
+#### No cookies by default
+
+Collection is cookieless by default, with no fingerprinting and no identity that persists across sessions.
+
+#### Never the content
+
+Form values, passwords, keystrokes and raw page text are never collected.
+
+#### Advanced tracking is opt-in
+
+Anything beyond the default has to be switched on deliberately and respect consent.
+
+#### Data kept apart
+
+Customer details are stored separately from the high-volume event data.
+
+ Where it stands
+
+Klixbait is an early foundation and isn’t production-ready. Still to come: processing the queue, storing events, wiring real data into the dashboard, heatmaps and production hardening.
+
+ Under the hood
+
+### How it’s built
+
+ TypeScript One repository with three packages
+
+ Browser SDK Dependency-free, and follows page changes in single-page apps
+
+ Cloudflare Workers The public collection endpoint
+
+ Cloudflare Queues Holds events for processing
+
+ React The dashboard preview
+
+ Planned storage A column store for events, kept apart from account data
+
+The roadmap has five milestones: define the event format and tracker, validate and queue events, add a processor and analytics store, build the dashboard and heatmaps, then add consent controls, export and billing.
+
+---
+
+Source: https://work.falsewinger.com/case-study/manager-games
+
+Three browser games, one engine
+
+## Run the club. Make every call.
+
+By Sripad Kilikar · Published 3 Dec 2026 · Updated 10 Dec 2026
+
+Three fan games put you in the dugout for real 2026/27 fixtures: save Manchester United from relegation, win the league with Chelsea as Xabi Alonso, and win the Champions League with Arsenal as Mikel Arteta. You pick the XI, formation and tactics for every game.
+
+ JavaScript Match engine Google Apps Script GitHub Actions GitHub Pages
+
+ Save Man United Chelsea Arsenal Back to portfolio
+
+ 3 Games on one shared match engine
+
+ 3–4 Dec When each game was first committed
+
+ Real Fixtures, squads and injuries as of early December
+
+ The games
+
+### Three jobs, one engine
+
+Each game starts from the real table and fixture list. Everything after kick-off is simulated.
+
+#### Save Manchester United
+
+United are near the bottom of the table. You choose the XI, formation and tactics for each remaining real 2026/27 Premier League fixture and try to keep the club up.
+
+#### Win the league with Chelsea
+
+You are Xabi Alonso. Chelsea start 9th and 11 points behind Arsenal. Fall outside the top six after the trip to Aston Villa on 27 February, or lose BlueCo’s confidence, and you are sacked. Ratings are tuned so a well-managed season wins the title roughly one time in three.
+
+#### Win the Champions League with Arsenal
+
+You are Mikel Arteta, with Arsenal 7th in the league phase and three games left. It follows the post-2024 format with real UEFA dates, a fixed bracket, two-legged ties, extra time and penalties, and a one-match final at the Metropolitano on 5 June 2027.
+
+#### Injuries and the calendar
+
+Injuries are counted in days, so a player out for three weeks misses whatever falls in those three weeks. In the Arsenal game, a January signing joins the knockout squad from 1 February, following UEFA’s List A rules.
+
+#### Leaderboards and sharing
+
+Each game has a sign-up gate, daily attempts and sharing. Scores go to a Google Sheet through an Apps Script web app. Arsenal runs are ranked by furthest round, then league-phase finish, then league-phase points.
+
+#### Fresh news
+
+The Chelsea game refreshes a news file from The Sportzine feed every six hours with a scheduled GitHub Actions workflow.
+
+ Under the hood
+
+### How it’s built
+
+ One match engine Shared across the games, with no DOM access, so it also runs in Node for the tests
+
+ Single static page Each game is one index.html with no build step
+
+ Real starting data Squads, injuries, fixtures and the starting table are real; ratings are the games’ own estimates
+
+ Simulated rest Every game without the club you manage is simulated; Arsenal’s matchdays 6 to 8 use the real fixtures
+
+ Tests on deploy node --test checks the engine, and the Arsenal deploy workflow runs the tests
+
+ Hosted free GitHub Pages, with one subdomain per game
+
+These are unofficial fan games, not affiliated with the clubs, the managers or the Premier League. They’re published by The Sportzine, my independent sports site.
+
+---
+
+Source: https://work.falsewinger.com/case-study/notchos
+
+A personal Mac app
+
+## Your Mac’s notch, put to work.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 19 Nov 2026
+
+QWINTO turns the notch into a Pomodoro timer, a music controller, a battery monitor, and a place to see messages from your phone.
+
+ macOS SwiftUI AppKit AppleScript Telegram Bot API Core Audio
+
+ Back to portfolio
+
+ 6 Features in the notch
+
+ 2 Looks: matte or Liquid Glass
+
+ ~3,500 Lines of Swift in one codebase
+
+ Features
+
+### What it does
+
+Each piece lives in the notch, so it’s always one hover away. Here is what each one is for.
+
+#### Pomodoro timer
+
+Focus and break sessions with the border as the progress bar. It runs down, red for focus and green for break.
+
+- Repeat rounds, auto-start, skip and restart
+
+- Daily streak with a week view
+
+- Floating pill that you can resize from its edges
+
+ Why I added it: Long pieces and match reports need blocks of uninterrupted focus. The timer keeps those blocks to a set length, and the streak gives a daily goal to hit.
+
+#### Music in the notch
+
+Play, pause, skip and scrub for Apple Music, Spotify and browser audio.
+
+- Album art and a level meter in the closed notch
+
+- YouTube titles and thumbnails in the browser
+
+- 10-second skip and progress for supported apps
+
+ Why I added it: I listen to music or videos while I write and edit. Controlling playback from the notch means I don’t have to switch windows and break my flow.
+
+#### Battery alerts
+
+A popup when the battery is low or full, with a faint corner glow that fades when you dismiss it.
+
+- Set your own low and full levels
+
+- Under the notch or centred on the screen
+
+- Works on external displays too
+
+ Why I added it: I often write away from the charger. A warning gives me time to save my work and plug in before the laptop dies in the middle of a draft.
+
+#### Messages with your phone
+
+Connected through a Telegram bot of your own. Send text from the Mac to your phone, and read replies in the notch.
+
+- Copy any message with one click
+
+- Save notes and a clipboard history
+
+- /remind for timed reminders with a popup
+
+ Why I added it: I write on the Mac and check my phone on the move. Sending text between them means ideas and quotes don’t get lost, and reminders keep deadlines and post times in view.
+
+#### Battery and speed
+
+Battery percentage with time left, next to a one-tap internet speed test.
+
+ Why I added it: Uploads and live streams fail on a weak connection. A quick check before I start tells me whether to go ahead or wait.
+
+#### Two looks
+
+A flat matte style that blends into the notch, or a frosted Liquid Glass style. One switch in Settings.
+
+ Why I added it: The notch sits in the middle of my screen every day, so it should look calm and not distract. Two styles let me pick the one that suits the day.
+
+ Popups
+
+### Two places to appear
+
+Battery, reminders and messages can appear under the notch or in the middle of the screen.
+
+#### Under the notch
+
+Drops down from the notch, like the closed chips do. Quick to glance at.
+
+ Why I added it: Small updates like battery or a finished session can stay out of the way, and a glance is enough.
+
+#### Centre of the screen
+
+Bigger cards for things you shouldn’t miss, such as a reminder or a message from your phone.
+
+ Why I added it: A reminder or message from my phone can be easy to miss in a busy day. A centred card makes sure I see it.
+
+ Under the hood
+
+### How it’s built
+
+Written in Swift for macOS, with a single codebase of about 3,500 lines.
+
+ SwiftUI + AppKit Custom panels, the notch window and the floating timer
+
+ Core Audio Detects which app is making sound
+
+ AppleScript Reads and controls Music, Spotify and browser tabs
+
+ Telegram Bot API Two-way messages, with the owner locked to one chat
+
+ Local storage Settings, notes and streaks stay on the Mac
+
+ Accessibility Media keys for apps that need them, with a clear repair step
+
+Built solo as a personal project to learn macOS app development, then designed around how people actually use a Mac day to day. It isn’t sold or distributed.
+
+---
+
+Source: https://work.falsewinger.com/case-study/reel-kitchen
+
+A recipe app for short videos
+
+## Paste a reel, get a recipe.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 18 Nov 2026
+
+Reel Kitchen turns Instagram Reels, YouTube Shorts and TikToks into recipes you can actually cook from, then shows what you can make with what’s in your kitchen.
+
+ Claude artifact JavaScript vidIQ connector Claude Web Audio
+
+ Back to portfolio
+
+ 3 Platforms: Instagram, YouTube, TikTok
+
+ 7 Courses on the menu board
+
+ 26 Tags a recipe can carry
+
+ Features
+
+### What it does
+
+A link goes in, a structured recipe comes out, and the app keeps it for later.
+
+#### A recipe from a link
+
+Paste a reel link and the video is watched for you: the voiceover, the on-screen text and every step.
+
+- Ingredients with quantities and units
+
+- Steps in order, with timings where there’s waiting
+
+- Course, cuisine, difficulty and tags
+
+ How it works: The vidIQ connector writes down what the video shows and says. Claude then turns those notes into a recipe in a fixed structure.
+
+#### When the link can’t be watched
+
+For a private account or a photo post, paste the caption or transcript, or add screenshots of the ingredient list. Anything added is combined with what the video shows.
+
+#### Guesses are labelled
+
+Short videos often skip quantities. Where one is missing, a typical amount is filled in and marked “est.” so you know it didn’t come from the video.
+
+#### What’s in your kitchen
+
+Add the ingredients you have and the recipes re-rank by how much of each you can already make.
+
+- Each card shows what you have and what’s missing
+
+- Salt, oil and water are assumed
+
+#### A menu board
+
+Saved recipes are grouped by course and can be filtered by tag. Inside a recipe, changing the servings rescales every quantity.
+
+#### Cook mode
+
+Cook mode shows one step at a time in large type, with a progress bar across the top.
+
+- A timer on any step that needs one
+
+- A beep when the timer finishes
+
+- Large back and next buttons
+
+ Under the hood
+
+### How it’s built
+
+ One page A single HTML file with plain JavaScript
+
+ vidIQ connector Watches the short video and describes it
+
+ Claude Writes the recipe as structured data
+
+ Saved per person Recipes are kept for each signed-in user, with browser storage as a fallback
+
+ Web Audio Plays the timer beep
+
+ Light and dark Follows the device’s theme
+
+Example recipes fill the board until the first reel is added, so the app is useful to look at from the first visit.
+
+---
+
+Source: https://work.falsewinger.com/case-study/sportskeeda
+
+Case study
+
+## Helping grow Sportskeeda's social audience past 4.5 million
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 19 Nov 2026
+
+As content strategist and social media manager, I planned what Sportskeeda published across social, web and app, ran coverage of the biggest sporting events, and led a pool of 30+ freelance writers.
+
+ 4.5M+ Followers on the main Facebook page
+
+ 1.5M+ Followers on Sportskeeda Football
+
+ 4 Premier League greats interviewed
+
+ Project details
+
+### The brief
+
+ Client Sportskeeda
+
+ My role Content Strategist, Social Media Manager & Journalist
+
+ When 2016 – 2018
+
+Sportskeeda needed a steady flow of timely, shareable content across its social pages, website, app and push notifications, especially around major sporting events.
+
+ What I did
+
+### Process
+
+ 1
+
+#### Planned monthly social calendars
+
+Built monthly content calendars for the main Facebook page and Sportskeeda Football.
+
+ 2
+
+#### Planned topics from trend data
+
+Used Google Trends and CrowdTangle to spot what fans were searching for and sharing, and planned topics around it.
+
+ 3
+
+#### Led the freelance writer pool
+
+Ran day-to-day operations for 30+ freelance writers: assigning topics, keeping output moving and maintaining quality.
+
+ 4
+
+#### Ran big-event coverage everywhere at once
+
+Managed coverage of major sports events across social, web, app notifications and website notifications.
+
+ 5
+
+#### Interviewed Premier League legends
+
+Interviewed Alan Shearer, Shay Given, Paul Dickov and John Barnes. Shearer's was booked for ten minutes and ran to 24.
+
+ Exclusive interviews
+
+### Football Interviews
+
+#### Alan Shearer
+
+Newcastle United · England · 1996–2006
+
+ Read interview
+
+#### Shay Given
+
+Newcastle United · Republic of Ireland · 1997–2009
+
+#### John Barnes
+
+Liverpool · England · 1987–1997
+
+#### Paul Dickov
+
+Manchester City · Scotland · 1996–2002, 2006–2007
+
+ Outcomes
+
+### Results
+
+- Helped grow the main Facebook page to more than 4.5 million followers.
+
+- Helped grow Sportskeeda Football to more than 1.5 million followers.
+
+- Articles shared by John Terry, Gary Lineker and Declan Rice.
+
+- Still writing and editing for Sportskeeda as a freelancer today.
+
+ Links
+
+### Further reading
+
+ Interview Alan Shearer picks between Messi and Ronaldo Sportskeeda Author page All my Sportskeeda articles Sportskeeda 
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/studio
+
+A sports content workspace
+
+## One workspace for the whole sports desk.
+
+By Sripad Kilikar · Published 9 Nov 2026 · Updated 1 Dec 2026
+
+News Desk brings Newsroom, Share, Create, Optimize and Audit together in one workspace: monitor the news, make graphics, check an article before publishing and audit how visible a site is to search and AI crawlers.
+
+ Cloudflare Workers Cloudflare D1 Workers AI RSS JavaScript
+
+ Open studio.falsewinger.com Back to portfolio
+
+ 5 Tools in one workspace
+
+ 35 Weighted checks in the AI crawler audit
+
+ 17 AI and search crawler user-agents probed
+
+ Tools
+
+### What’s inside
+
+Five tools that cover the work around a story: finding it, making it, checking it and sharing it.
+
+#### Newsroom
+
+A live editorial workspace with resizable columns, keyword columns, Newest or Priority sorting, saved stories synced through D1 and a story inspection drawer. It reads RSS feeds from BBC Sport, Sky Sports, Autosport, Motorsport.com and Formula1.com and groups stories that share a URL or near-identical headline.
+
+#### Optimize
+
+Works like PageSpeed Insights: enter a URL or switch to Draft and see four score gauges, then each group’s failed audits first and passed ones folded away. Checks cover on-page and technical SEO, structured data, content quality, image SEO, links and publisher transparency.
+
+#### AI Crawler Audit
+
+Runs 35 weighted checks, including 17 representative AI and search crawler probes, readable HTML, JSON-LD, discovery files and Answer Engine and Generative Engine Optimisation signals. Scan history is saved in D1.
+
+#### Create and Share
+
+A graphics editor with a Buffer integration for scheduling, and a short-link service.
+
+#### Short headlines with AI
+
+A Workers AI endpoint shortens a headline on request.
+
+#### Protected by design
+
+Every write, paid AI call and Buffer request needs a write key. Audits are rate-limited and reject private and local addresses to reduce server-side request forgery risk.
+
+ Under the hood
+
+### How it’s built
+
+ Cloudflare Workers Separate Workers for the API, Buffer and short links
+
+ D1 database Saved stories, audit history and hashed-IP rate limits
+
+ GitHub Actions deploy Pushing a Worker change deploys it and applies the database schema
+
+ Worker tests Run with node --test
+
+ Honest limits Checks read server-delivered HTML and don’t run JavaScript
+
+ Feed terms Shows headlines and short excerpts with links back to the publisher
+
+News Desk is a focused implementation inspired by SEOmator’s audit categories, not a port of its full rule set. Scores are diagnostic heuristics, not predictions of search rankings or AI citations.
+
+---
+
+Source: https://work.falsewinger.com/case-study/styl
+
+Case study
+
+## Building the content engine for a salon-booking app
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 18 Nov 2026
+
+STYL was a salon-booking app that needed to be found, and to keep its users coming back. I covered both: search content to bring people in, and CRM, email and app messaging to bring them back.
+
+ 100+ SEO articles written
+
+ 4 Channels: search, email, CRM and app
+
+ Project details
+
+### The brief
+
+ Client STYL
+
+ My role Data & Content Strategist
+
+ When 2015
+
+ Sector Lifestyle & beauty tech
+
+STYL was a salon-booking app entering a crowded market. It needed organic visibility to acquire users and a retention plan to keep them coming back after the first booking.
+
+ What I did
+
+### Process
+
+ 1
+
+#### Built the search footprint
+
+Researched keywords around salon services, beauty tips and local booking queries, then wrote and published SEO articles to build STYL's organic presence from scratch.
+
+ 2
+
+#### Wrote the retention funnel
+
+Created email sequences, CRM messaging and in-app notifications to bring users back after their first booking.
+
+ 3
+
+#### Measured and adjusted
+
+Tracked which content drove sign-ups and repeat bookings, then shifted effort toward what was working.
+
+ 4
+
+#### Kept teams in step
+
+Coordinated with product, design and marketing so the content plan stayed aligned with feature launches and campaigns.
+
+ 5
+
+#### Researched the market
+
+Analysed competitor positioning and customer feedback to find the angles STYL could own in its content.
+
+ Outcomes
+
+### Results
+
+- A library of 100+ search articles behind the brand.
+
+- Retention messaging across email, CRM and in-app notifications.
+
+- A direct line from customer feedback into the content plan.
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/the-sportzine
+
+Case study
+
+## Beyond the rumour: building a football publication on credibility
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 19 Nov 2026
+
+I founded The Sportzine to cover football through original sourcing and context, rather than repeating the transfer rumour of the day.
+
+ Visit The Sportzine Author page 
+
+ 50K+ Followers on X
+
+ 2023 Planning began
+
+ 2025 Active development began
+
+ Project details
+
+### The brief
+
+ Client The Sportzine
+
+ My role Founder & hands-on content strategist
+
+ When 2023 – present
+
+ Background
+
+### The challenge
+
+Football fans are surrounded by transfer rumours, anonymous insiders and speculation that spreads before anyone checks whether it is credible.
+
+Unreliable accounts on X were presenting speculation as inside information, and reports from obscure sites were being repeated by bigger newsrooms without enough scrutiny. I wanted a publication that investigated the context behind the big stories and helped readers understand what was actually happening.
+
+ What I did
+
+### The strategy: context before noise
+
+ 1
+
+#### Build reporting around relationships
+
+I'd been in football journalism since the early 2010s, with contacts connected to clubs and player representation. I used them to understand developments beyond the public narrative, and kept growing that network.
+
+ 2
+
+#### Reconstruct the full story
+
+Big stories rarely come from one conversation. I combined source conversations, published reporting, timelines and analysis to connect developments that others treated as separate updates.
+
+ 3
+
+#### Cross-check before publishing
+
+One source was never treated as established fact. I checked reports against other sources and looked for overlap before deciding what to include and how to frame it.
+
+ 4
+
+#### Pair deep reporting with social-first publishing
+
+Alongside long-form pieces, the social plan mixed breaking news, exclusives, live match updates and quizzes, giving fans a reason to follow between big stories.
+
+ Published work
+
+### Selected reporting
+
+ Deep dive The Enzo Fernandez transfer saga Connects developments over time instead of treating each report as an isolated rumour. Analysis Inside the Enzo Maresca-Chelsea situation Reported disagreements, contract talks and links to Manchester City. Interview Salomon Kalou on Chelsea's managerial situation An interview-led piece that performed strongly on social. 
+
+ Outcomes
+
+### Results
+
+- An X audience of more than 50,000 followers.
+
+- Strong social interest in deep dives like the Enzo Fernandez piece and interviews like Salomon Kalou.
+
+- A reputation for exclusives, built on source relationships and taking time to check a story.
+
+ Takeaway
+
+### What I learned
+
+"A publication doesn't have to compete on speed alone if it can give readers a clearer understanding of the story."
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/thesportzine-fpl
+
+A fantasy football dashboard
+
+## Your FPL team, live and planned ahead.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 18 Nov 2026
+
+FPL Helper is a dashboard for Fantasy Premier League managers. Enter an FPL ID and it shows the squad, live points, rank, fixtures, leagues and player price movement.
+
+ JavaScript Vite Cloudflare Pages Functions FPL public data SVG
+
+ Open fpl.thesportzine.com Back to portfolio
+
+ 1 Thing to enter: your FPL ID
+
+ 45 s Cache on each data request
+
+ 23 Club kits drawn as SVG
+
+ Features
+
+### What it does
+
+Everything loads from one manager ID, with no account login.
+
+#### Live gameweek points
+
+Points for the current gameweek, marked as live or provisional, beside overall points, overall rank, team value and money in the bank.
+
+#### The squad, in kit
+
+The starting eleven and the bench are laid out in club kits, with the captain, automatic substitutions and injured players marked.
+
+- The next FPL deadline is shown alongside
+
+#### Transfer suggestions
+
+Suggests the best five transfers for the squad, and the top three replacements for any one player, all within the available budget.
+
+#### Predicted points and fixtures
+
+Predicted points for the next gameweek, the next three and the next five, alongside ratings for upcoming fixtures.
+
+#### Squad planner
+
+A planning mode for trying transfers and changes to the starting eleven before making them for real.
+
+- Shows the remaining budget and total squad value
+
+- Reset or restore the squad at any point
+
+#### Leagues
+
+Lists every league the manager is in, classic and head-to-head. Expand one to see its standings, or open the full league table.
+
+#### Price changes
+
+Shows how player prices have moved, including the price swing across your own squad.
+
+#### Chip strategy
+
+A chip strategy panel with a recommended gameweek.
+
+ Under the hood
+
+### How it’s built
+
+ JavaScript + Vite A plain JavaScript app with no framework
+
+ Pages Functions Two small API routes, one for a manager and one for a league
+
+ Public FPL data Reads only what Fantasy Premier League makes public
+
+ Short caching Responses are cached for 45 seconds to stay close to live
+
+ ID saved locally The manager ID is kept in the visitor’s browser for next time
+
+ SVG kits Every club kit is a drawn SVG
+
+The site doesn’t log in to a Fantasy Premier League account and doesn’t make transfers for anyone. It is published by The Sportzine, my independent sports site.
+
+---
+
+Source: https://work.falsewinger.com/case-study/var-room
+
+A daily football game
+
+## Are you smarter than VAR? You make the call.
+
+By Sripad Kilikar · Published 5 Dec 2026 · Updated 8 Dec 2026
+
+Every week brings five of the most controversial incidents from the real gameweek. Each one is a top-down animated replay or a written match report, and you have 30 seconds to answer the question VAR is checking.
+
+ JavaScript Canvas GitHub Actions Google Apps Script localStorage
+
+ Open var.thesportzine.com Back to portfolio
+
+ 30 s To make each call
+
+ 5 Incidents in each puzzle
+
+ 40 Fictional incidents in the daily Laws quiz pool
+
+ Features
+
+### What it does
+
+A daily puzzle with a clock, a replay and the Law behind each answer.
+
+#### Scored against the Laws
+
+A correct call is worth 100 points, plus up to 50 for speed. After each call you see the Law it hinges on and the reasoning.
+
+#### One puzzle a day
+
+Like Wordle, everyone gets the same puzzle on the same date. Your streak and past results are saved in your browser, and replaying a past puzzle from the archive doesn’t change its saved score.
+
+#### Animated replays
+
+Incidents are top-down animated replays or written match reports. Some show the question only after you click Reveal question, and the clock starts then. Offside lines can be drawn on a frozen frame.
+
+#### A daily Laws quiz
+
+On days with no hand-made puzzle, the game picks five fictional incidents from a pool of 40, so there’s always something to play.
+
+#### Leaderboard and fan split
+
+A Google Apps Script web app over a Google Sheet adds a leaderboard and a fan split, the same setup as the other Sportzine games.
+
+#### Keyboard play
+
+Built to be played quickly from the keyboard as well as by tapping.
+
+ Under the hood
+
+### How it’s built
+
+ Static site No build step and no dependencies
+
+ One file per puzzle A new daily puzzle is a single data file with no code changes
+
+ Validated before deploy A validator checks every week file and the daily pool, and a file with errors blocks the deploy
+
+ Single-file build One command writes a self-contained HTML file
+
+ Season quiz pages Quiz pages for the whole 2026/27 season, each gameweek and each club are generated at deploy
+
+ Rules engine Calls, scoring and ranks live in a module with no DOM, shared with the validator
+
+Hand-made puzzles use real incidents written up from match reporting, such as two from Arsenal 2–2 Manchester City on 29 November 2026. It’s published by The Sportzine, my independent sports site.
+
+---
+
+Source: https://work.falsewinger.com/case-study/viral-footy
+
+Case study
+
+## From a solo account to a 750,000-follower football network in a year
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 19 Nov 2026
+
+I began at ViralFooty as a one-person operation, grew three Facebook and Twitter accounts past 750,000 followers in a year, then hired and trained a team to keep it running.
+
+ 750K+ Followers across three accounts
+
+ 1 yr To get there
+
+ 8 People hired and trained
+
+ Project details
+
+### The brief
+
+ Client ViralFooty
+
+ My role Content Creator & Strategist
+
+ When 2013 – 2015
+
+Football fans on Facebook and Twitter had endless pages to follow. A new account needed content people wanted to share, posted often enough to keep showing up.
+
+ What I did
+
+### Process
+
+ 1
+
+#### Created the content myself
+
+Wrote the posts and made the graphics in Photoshop, building a recognisable style across three accounts.
+
+ 2
+
+#### Published consistently
+
+Kept a steady publishing rhythm so the pages stayed in followers' feeds.
+
+ 3
+
+#### Built a team
+
+As the pages grew, hired eight people and trained them in content creation, Photoshop graphics and social publishing.
+
+ Outcomes
+
+### Results
+
+- Three accounts grown to more than 750,000 followers within a year.
+
+- A one-person operation turned into a team of eight.
+
+ Takeaway
+
+### What this shows
+
+Growing an audience is one skill. Teaching others to do it well, so it keeps growing without you, is another.
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/what-you-shop
+
+A daily product-pick site
+
+## A new product pick, every day.
+
+By Sripad Kilikar · Published 31 Oct 2026 · Updated 9 Dec 2026
+
+What You Shop shares one product pick a day. Each pick links to the store where you can buy it, and the site doesn’t sell anything itself.
+
+ Node.js Google Sheets GitHub Actions Static HTML llms.txt
+
+ Open whatyoushop.com Back to portfolio
+
+ 1 Google Sheet runs the whole catalogue
+
+ Daily A new product pick
+
+ Every few hours Rebuild from the sheet
+
+ Features
+
+### What it does
+
+A sheet in, a fast static site out.
+
+#### Sheet to site
+
+A Node script reads the sheet and builds the whole site as plain HTML, including category pages, About, Privacy, sitemap and robots files, on a schedule in GitHub Actions.
+
+#### Readable by machines
+
+Every product is in the HTML, so search engines and AI assistants can read it without running JavaScript.
+
+#### Clear about the model
+
+Each product links to the seller’s own page, such as Amazon. The site discloses that it earns from qualifying purchases as an Amazon Associate and doesn’t sell anything itself.
+
+#### One config file
+
+Site name, links, intro text and FAQ live in one config file, so changing copy doesn’t mean touching the generated pages.
+
+ Under the hood
+
+### How it’s built
+
+ Google Sheet Add a row and the product appears on the next build
+
+ Build script A single Node file with no framework
+
+ GitHub Actions Rebuilds the site every few hours
+
+The site follows the same approach as my other builds: a small, plain system that does one job and can be edited without code.
+
+---
+
+Source: https://work.falsewinger.com/case-study/world-cup-2026
+
+Case study
+
+## Covering all 104 matches of the 2026 World Cup on social
+
+By Sripad Kilikar · Published 4 Nov 2026 · Updated 19 Nov 2026
+
+Unite8Sports needed a social presence for every game of the first 48-team World Cup. I planned, wrote and published the coverage, matchday after matchday, from the opening game to the final.
+
+ 104 Matches covered, group stage to final
+
+ 48 Teams in the expanded tournament
+
+ 1 Content calendar running the whole campaign
+
+ 96M+ Views generated
+
+ Project details
+
+### The brief
+
+ Client ZEE Unite8Sports with mktgstack
+
+ My role Social content strategist (agency side, mktgstack)
+
+ When 2026
+
+ The challenge
+
+### 48 teams, 104 games, no gaps
+
+The 2026 World Cup was the biggest yet: 48 teams and 104 matches across the United States, Canada and Mexico, often several games a day. ZEE's Unite8Sports wanted to show up for all of it on social, without the feed going quiet on busy matchdays.
+
+I worked on the account through the agency mktgstack, owning the content from idea to published post.
+
+ What I did
+
+### Process
+
+ 1
+
+#### Built the calendar around the fixture list
+
+Mapped every match to planned posts so each matchday had coverage ready before kick-off.
+
+ 2
+
+#### Ideated formats and wrote the posts
+
+Came up with the content ideas for each game and wrote the copy for every post.
+
+ 3
+
+#### Briefed and reviewed the designs
+
+Turned each idea into a design brief and checked creative before it went out.
+
+ 4
+
+#### Published through the tournament
+
+Managed publishing across the campaign so coverage stayed consistent from the first match to the last.
+
+ Outcomes
+
+### Results
+
+- Every one of the 104 matches covered, with no gaps on multi-game days.
+
+- Campaign performance tracked in a dedicated Instagram performance report.
+
+- I turned that report into a reusable one-page performance report template for future campaigns.
+
+ Get in touch 
+
+I'm open to content and social media roles, in sport and beyond. Let's talk about what you're building — sripad@falsewinger.com
+
+---
+
+Source: https://work.falsewinger.com/case-study/zociowl-report
+
+A private analytics dashboard
+
+## Every account and site, on one page.
+
+By Sripad Kilikar · Published 13 Nov 2026 · Updated 19 Nov 2026
+
+Checking several Instagram accounts, Google Analytics and AdSense one by one was eating my mornings. All-in-One Client Management brings them together in one dashboard, built with AI instead of a developer.
+
+ React TypeScript Cloudflare Workers Cloudflare D1 Recharts Cloudflare Access
+
+ Back to portfolio
+
+ 8am Daily data refresh
+
+ 3 Sources: Instagram, GA, AdSense
+
+ 1 Page instead of many tabs
+
+ Features
+
+### What it does
+
+One login, one page, and the same layout for every account.
+
+#### One Instagram view
+
+Followers, views, impressions and the other available metrics across every account, with totals at the top and a country-level breakdown.
+
+#### Filter by account
+
+Account logos sit in a row at the top. Click one to filter the whole dashboard to that account, and click again to see them all.
+
+#### A website tab
+
+The website tab combines Google Analytics and AdSense: views and users per day, channels, top pages and countries.
+
+#### Revenue reporting
+
+AdSense earnings sit beside the traffic that produced them, with page RPM, impressions RPM and ad impressions.
+
+#### Clients and brands
+
+An agency view groups accounts under brands and brands under clients, so one dashboard can hold more than one set of accounts.
+
+#### Build a report
+
+Choose the accounts and the period, build the report on screen, then download it.
+
+#### Refreshes itself
+
+Data refreshes once a day at 8am. Accounts and websites can be added or removed from a settings page.
+
+ Under the hood
+
+### How it’s built
+
+ React + TypeScript The dashboard interface, built with Vite
+
+ Recharts Charts for traffic, growth and revenue
+
+ Cloudflare Workers Serves the app and its API
+
+ Cloudflare D1 Stores daily figures for each account
+
+ Cloudflare Access Keeps the dashboard behind a single login
+
+ Scheduled jobs A daily run at 08:00 IST and a check every 15 minutes
+
+I designed it by sharing reference dashboards I liked and iterating on layouts with AI, then built and refined it step by step with AI writing the code. It is a private tool made for how I actually work, and the interface labels any figure that is sample data.
+
+---
+
+Source: https://work.falsewinger.com/about/
+
+About
+
+## Sripad Kilikar
+
+Published 29 Dec 2026
+
+Sripad Kilikar is a content and social media strategist with 13 years in sports media, tech, lifestyle and iGaming. He writes, runs launches, grows audiences and builds his own tools with AI. He works remotely from India with teams in any time zone.
+
+ Contact Sripad See the work
+
+ 25,000+ Articles written and edited
+
+ 5M+ Social followers grown
+
+ 96M+ Views on World Cup 2026 coverage
+
+ 13 Years in content
+
+### What does Sripad do?
+
+He plans, writes and publishes content for sports and consumer brands, then grows the audience for it. That covers editorial strategy, social media, SEO, video scripts and launches. He also builds working tools with Claude and ChatGPT, including a sports newsroom workspace, a client dashboard and several football games.
+
+### Where has he worked?
+
+He has been freelance since 2019, writing and editing for Dream11, FanCode, Sportskeeda, Read Network, PFSN and others. Before that, he held content and growth roles at Sportskeeda, FindYogi, STYL and ViralFooty between 2013 and 2018, moving from solo creator to leading a group of more than 30 writers.
+
+ 2019 to now
+
+#### Freelance strategist
+
+Ran content for all 104 matches of the 2026 World Cup for ZEE’s Unite8Sports with mktgstack. Built The Sportzine website and grew it past 50,000 followers in a year. Read the case study.
+
+ 2016 to 2018
+
+#### Sportskeeda
+
+Content strategist, social media manager and journalist. Grew the main Facebook page by over 3 million followers and Sportskeeda Football by over 1.5 million. Read the case study.
+
+ 2016
+
+#### FindYogi
+
+Content and growth manager. Organic traffic rose 3,000% in three months through the company blog and articles on other sites. Read the case study.
+
+ 2015
+
+#### STYL
+
+Data and content strategist for a salon-booking app. Wrote 100+ search-led articles, email campaigns and app notifications. Read the case study.
+
+ 2013 to 2015
+
+#### ViralFooty
+
+Grew three Facebook and Twitter accounts past 750,000 followers in just over a year, then hired and trained a team of eight. Read the case study.
+
+ Certificates and languages
+
+#### Training
+
+Google Analytics, Google Data Analytics, HubSpot Content Marketing and SEMrush SEO Fundamentals. Speaks English, Hindi, Malayalam, Tamil and Konkani.
+
+### How can you reach him?
+
+Email sripad@falsewinger.com or send a message through the contact form. He is also @falsewinger on LinkedIn, X, Instagram and Telegram. His published articles are listed on Muck Rack.
